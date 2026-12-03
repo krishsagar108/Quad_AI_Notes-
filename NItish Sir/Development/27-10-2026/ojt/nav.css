@@ -1,0 +1,40 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: aqua;
+    border-radius: 10px;
+}
+
+.pages{
+    display: flex;
+    border: 2px solid white;
+    border-radius: 50%;
+}
+.logobox{
+    display: flex;
+    border: 2px solid white;
+    /* border-radius: 50%; */
+}
+
+.logobox div{
+    /* border: 2px solid black; */
+    height: 40px;
+    background-color: blanchedalmond;
+    /* width: 40px; */
+}
+
+.pages ul{
+    background-color: greenyellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 2px solid black; */
+    width: 100px;
+    height: 40px;
+}

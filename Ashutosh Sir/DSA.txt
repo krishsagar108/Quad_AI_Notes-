@@ -1,0 +1,12 @@
+striver DSA sheet - https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z
+Aditya Verma - https://www.youtube.com/@TheAdityaVerma/playlists
+NeetCode - https://www.youtube.com/@NeetCode/courses
+
+
+
+Open Source Contribution 
+https://github.com/FreeCodeCamp/freecodecamp
+https://github.com/eddiehubcommunity
+https://github.com/appwrite/appwrite
+https://github.com/calcom
+https://github.com/twentyhq/twenty

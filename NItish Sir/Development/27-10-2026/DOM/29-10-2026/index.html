@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 id="hello_world">Hello World</h1>
+    <button id="change_color">Change Color</button>
+    <div class="flag_container hidden">
+        <div class="flag">
+            <div class="stick">
+            </div>
+            <div class="colors">
+                <div class="orange"></div>
+                <div class="White"><div class="circle"><img src="ajitakshaya_Ashok_Chakra.svg" alt=""></div></div>
+                <div class="green"></div>
+                
+            </div>
+        </div>
+    <script>
+        let h1 = document.getElementById("hello_world");
+
+
+        function change_h1_text() {
+            h1.innerText = "I am changed text"
+            console.log("Hello, World!");
+            h1.style.color = "red"
+            h1.style.backgroundColor = "aqua"
+        }
+
+        setTimeout(change_h1_text, 2000); 
+
+        let btn = document.getElementById("change_color");
+        btn.addEventListener("click", (event) => { 
+            h1.style.backgroundColor ="yellow"
+            let flag = document.getElementById("flag");
+            flag.classList.remove("hidden")
+        })
+
+    </script>
+</body>
+
+</html>

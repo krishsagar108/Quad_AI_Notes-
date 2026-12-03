@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .box{
+            background-color: aqua;
+            display: flex;
+            height: 100px;
+            width: 100px;
+            border: 2px solid black;
+            justify-content: center;
+            /* text-align: center; */
+            align-items: center;
+        }
+        .container{
+            gap: 10px;
+            /* margin: 100px; */
+            display: flex;
+            
+        }
+    </style>
+    <div class="container">
+        <div class="box">Box1</div>
+        <div class="box">Box2</div>
+        <div class="box">Box3</div>
+        <div class="box">Box4</div>
+        <div class="box">Box5</div>
+        <div class="box">Box6</div>
+        <div class="box">Box7</div>
+        <div class="box">Box8</div>
+        <div class="box">Box9</div>
+    </div>
+    <button id="change_color">Change Color</button>
+
+    <script>
+        let x = document.getElementsByClassName("box")
+        // console.log(x[2].innerHTML="Hello");
+        console.log(x[1].innerText = "Himanshu")
+        let btn = document.getElementById("change_color");
+        btn.addEventListener("click",(event)=>{
+            x[2].style.backgroundColor ="yellow"
+
+        })
+        
+    </script>
+</body>
+</html>

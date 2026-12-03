@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .container {
+            /* height: 100vh; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .container button {
+            height: 10vh;
+            width: 20vw;
+            border-radius: 20%;
+            font-size: large;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            
+        }
+
+        .container button[hover]{
+            background-color: blue;
+        }
+    </style>
+    <div class="star">
+    </div>
+    <div class="container">
+        <button onclick="Darkmode()">DarkMode</button>
+        <button onclick="Lightmode()">Light Mode</button>
+
+    </div>
+
+    <script>
+        function Darkmode() {
+            console.log("DarkMode active ");
+            document.body.style.backgroundColor = "grey"
+            star = document.getElementsByClassName("star")[0]
+            star.innerHTML = `<img width="96" height="96" src="https://img.icons8.com/fluency/96/new-moon.png" alt="new-moon"/>`
+
+        }
+        function Lightmode() {
+            console.log("Light mode active");
+            document.body.style.backgroundColor = "white"
+            star = document.getElementsByClassName("star")[0]
+            star.innerHTML = `<img src="sun.png" alt="" height="100px">`
+
+        const colorPicker = document.getElementById('bg-picker');
+
+        colorPicker.addEventListener('input', (event) => {
+
+        document.body.style.backgroundColor = event.target.value;
+  });
+
+
+        }
+    </script>
+</body>
+
+</html>

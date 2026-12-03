@@ -1,0 +1,60 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap:nowrap;
+    /* gap: 10px; */
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: aqua; */
+}
+
+.box1{
+    background-color: red;
+    color: white;
+    /* flex-grow: 100; */
+}
+
+.box2{
+    background-color: yellow;
+    /* flex-grow: 2; */
+}
+.box3{
+    background-color: violet;
+}
+.box4{
+    background-color: pink;
+}
+.box5{
+    background-color: green;
+}
+.box10{
+    background-color: red;
+    color: white;
+}
+
+.box9{
+    background-color: yellow;
+}
+.box8{
+    background-color: violet;
+}
+.box7{
+    background-color: pink;
+}
+.box6{
+    background-color: green;
+}
+
+

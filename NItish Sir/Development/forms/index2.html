@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+
+<body>
+    <form action="/NItish Sir/Development/Profile_card/index.html">
+        <div class="infobox">
+            <label for="name">Name:
+                <input  required type="text">
+            </label><br>
+            <label for="age">Age:
+                <input required type="number">
+            </label><br>
+            Gender:
+            <label for="gender">Male
+                <input type="radio" name="gender" value="Male" checked>
+            </label>
+            <label for="gender">Female
+                <input type="radio" name="gender" value="Female">
+            </label>
+            <label for="gender">Others
+                <input type="radio" name="gender" value="Trans">
+            </label>
+            <br>
+            <label for="address" required>
+                <textarea name="address" id="address" placeholder="Enter Your Address"></textarea>
+            </label>
+            <div class="email">
+                <label for="email">Email:
+                    <input type="email" required>
+                </label>
+            </div>
+            <div class="selectbox">
+                <label for="city">City:
+                    <select name="city" id="city">
+                        <option value="Patna">Patna</option>
+                        <option value="Muzzafarpur">Muzzafarpur</option>
+                        <option value="Aurangabad">Aurangabad</option>
+                        <option value="Nalanda">Nalanda</option>
+                        <option value="Deoghar">Deoghar</option>
+                    </select>
+                </label>
+                <div class="skill">
+                    <label for="fd">Python
+                        <input id="fd" name="Python" type="checkbox" value="Python">
+                    </label>
+
+                    <br>
+                    <label for="bd">Java Script
+                        <input id="bd" name="bd" type="checkbox" value="Java Script">
+                    </label>
+                    <br>
+                    <label for="DS">Django
+                        <input id="DS" name="skills" type="checkbox" value="Django">
+                </div>
+                <div class="dateofbirth">
+                    <label for="birthday">Date of Birth:</label>
+                    <input type="date" id="birthday" name="birthday">
+                </div>
+                <div class="cv">
+                    <label for="cv"> Upload Your Resume:
+                        <input required type="file">
+                    </label>
+                </div>
+            </div>
+            <br>
+            <button>Submit</button>
+    </form>
+</body>
+
+</html>

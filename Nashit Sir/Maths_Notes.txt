@@ -1,0 +1,10 @@
+Logical Connectives: And, Or, Not
+
+Functions - 
+
+Domain = The set of all possible inputs (set A). Every elements MUST be mapped. 
+CoDomain - The set of all possible outputs (set B). Not all elements need to be used. 
+Range(Image) 0 The set of elements in B that are actually mapped to. Range.
+
+
+

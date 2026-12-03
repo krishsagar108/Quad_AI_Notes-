@@ -1,0 +1,209 @@
+Role Play in pairs conversation. 
+
+Ashutosh Sir - Research more in open source programs and find which you can work on (15 days)
+                Two to Three 
+                Phone No - 9162147283
+
+
+
+Akansha Mam - HW from alteast 4 website  shine, monstershalla or others . Search - Salary, requirement for fronted developer. 22-09-2026
+
+
+
+1. Technix 
+
+Tyoical salary range - 2.4-2.6 LPA with 1-3 year exp
+Web Developer React Js & Node Js - Amiure International - 1 - 7 years - Not Disclosed
+
+The candidate shall have to:-
+Work on the cloud-based backend and frontend system built in React and Nodejs.
+He shall be responsible for the development and maintenance of the website.
+Develop & maintain front end website architecture on React Js
+Designing user interactions on web pages.
+Develop & maintain back end website applications. on Node Js
+Creating servers and databases for functionality. on DigitalOcean / AWS
+Ensuring cross-platform optimization for mobile phones.
+Ensuring responsiveness of applications.
+Working alongside graphic designers for web design features.
+Seeing through a project from conception to finished product.
+Designing and developing APIs
+Job Specification:
+    Excellent verbal communication skills.
+    Good problem-solving skills.
+
+Attention to detail. -> Good Knowledge of handling VM instances in Digital Ocean, AWS.
+
+
+
+3. Web Developer
+Citizen Bachat Avam Sakh Swawlambi Sahakari Samiti Ltd.
+•
+Patna, Bihar
+•
+₹25,000 - ₹30,000 a month
+Apply now
+
+
+Job details
+Here’s how the job details align with your profile.
+Pay
+₹25,000 - ₹30,000 a month
+Job type - Permanent - Full-time
+Benefits - Pulled from the full job description, Health insurance, Life insurance, Cell phone reimbursement, Leave encashment, Provident Fund
+Full job description
+Key Responsibilities:
+                        Design, develop, and maintain dynamic and responsive websites/web applications.
+                        Ensure website functionality, performance optimization, and cross-browser compatibility.
+                        Collaborate with design, marketing, and content teams to implement UI/UX improvements.
+                        Write clean, scalable, and well-documented code.
+                        Manage hosting, domain, and website security updates.
+                        Integrate third-party APIs and troubleshoot technical issues.
+                        Required Skills & Qualifications:
+
+Bachelor’s degree in Computer Science, IT, or related field (or equivalent experience).
+Proficiency in HTML, CSS, JavaScript, PHP, MySQL.
+Experience with frameworks such as React, Angular, or Vue.js (preferred).
+Familiarity with WordPress/Shopify/Other CMS.
+Knowledge of SEO, website speed optimization, and responsive design.
+Strong problem-solving skills and attention to detail.
+Job Types: Full-time, Permanent
+
+Pay: ₹25,000.00 - ₹30,000.00 per month
+
+Benefits:
+
+Cell phone reimbursement
+Health insurance
+Leave encashment
+Life insurance
+Provident Fund
+Work Location: In person
+
+
+
+2.  Role: Back End Developer
+Industry Type: IT Services & Consulting
+Department: Engineering - Software & QA
+Employment Type: Full Time, Permanent
+Role Category: Software Development
+Education
+UG: Any Graduate
+PG: Post Graduation Not Required
+Key Skills
+BackendFront endArchitectureApplication programmingMobile phonesJavascriptProgrammingWeb designingAWSSoftware services
+
+
+
+
+
+Senior Developer
+Fillip Technologies Private Limited
+•
+Kankarbagh, Patna, Bihar
+•
+₹20,000 - ₹30,000 a month
+Apply now
+
+
+Job details
+Here’s how the job details align with your profile.
+Pay
+₹20,000 - ₹30,000 a month
+Job type
+Full-time
+Full job description
+Company: Fillip Technology
+
+Position: Senior Developer
+Location: Kankarbagh , Patna ,Bihar
+Experience: 3+ Years
+Employment Type: Full-Time
+
+Job Summary:
+
+We are looking for a skilled and experienced Senior Developer to join our technology team. The ideal candidate will be responsible for designing, developing, testing, and maintaining high-quality software solutions while working closely with cross-functional teams.
+
+Key Responsibilities:
+
+Design, develop, and implement scalable software applications.
+Write clean, efficient, and maintainable code.
+Analyze business requirements and convert them into technical solutions.
+Develop and optimize existing applications for better performance.
+Perform code reviews and ensure coding standards are followed.
+Identify and resolve software bugs and technical issues.
+Collaborate with developers, designers, and product teams.
+Stay updated with emerging technologies and industry trends.
+Mentor junior developers and support team growth.
+Required Skills & Qualifications:
+
+Bachelor’s degree in Computer Science, IT, or related field.
+3+ years of experience in software development.
+Strong knowledge of programming languages such as JavaScript / PYTHON/ HTML/ CSS/ PHP / .NET (as per requirement).
+Experience with databases like MySQL, SQL Server, MongoDB, etc.
+Good understanding of APIs, web development, and software architecture.
+Experience with version control tools like Git.
+Strong problem-solving and analytical skills.
+Ability to work independently and in a team environment.
+Experience in handling end-to-end development projects
+What We Offer:
+
+Competitive salary package
+Growth and learning opportunities
+Collaborative work environment
+Opportunity to work on innovative projects
+Pay: ₹20,000.00 - ₹30,000.00 per month
+
+Work Location: In person
+
+
+Full Stack Developer - React + Node - Remote Work:
+At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+
+Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
+
+When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success.
+
+Full Stack Developer - React + Node at BairesDev
+
+We are looking for a Full Stack Developer with experience in React and Node.js to join our development team. In this role, you'll be responsible for building responsive web applications, implementing frontend interfaces and backend functionality, and collaborating with cross-functional teams to deliver high-quality solutions.
+
+What You'll Do:
+
+- Develop modern web applications using React and Node.js.
+- Implement RESTful APIs for communication between frontend and backend.
+- Build and optimize state management solutions using Redux or Context API.
+- Create and maintain database integrations with SQL databases, particularly PostgreSQL.
+- Participate in code reviews and implement best practices.
+- Collaborate with design and product teams to deliver user-friendly features.
+
+What we are looking for:
+
+- 3+ years of experience with React.
+- Proficiency in TypeScript.
+- Experience with Node.js for backend development.
+- Knowledge of RESTful API design and implementation.
+- Experience with state management using Redux and/or Context API.
+- Familiarity with SQL databases, particularly PostgreSQL.
+- Advanced level of English.
+
+Nice to have:
+
+- Experience with AWS ecosystem services.
+- Knowledge of containerization with Docker.
+- Familiarity with AWS Bedrock.
+- Experience with Infrastructure as Code.
+
+How we do make your work (and your life) easier:
+
+- 100% remote work (from anywhere).
+- Excellent compensation in USD or your local currency if preferred
+- Hardware and software setup for you to work from home.
+- Flexible hours: create your own schedule.
+- Paid parental leaves, vacations, and national holidays.
+- Innovative and multicultural work environment: collaborate and learn from the global Top 1% of talent.
+- Supportive environment with mentorship, promotions, skill development, and diverse growth opportunities.
+
+Join a global team where your unique talents can truly thrive!
+
+
+

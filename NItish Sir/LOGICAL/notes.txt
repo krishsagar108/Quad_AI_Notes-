@@ -1,0 +1,58 @@
+Data Types in JS
+1. Primitive Data Type - 
+    1. Numbers 
+    2. Strings
+    3. Null
+    4. Undefined
+    5. Bigint - Complex Number
+    6. Symbol
+    7. Boolean
+
+
+BigInt - 
+let number = BigInt(Number.MAX_SAFE_INTEGER);
+console.log(typeof number);
+console.log(number+1n);
+let himanshu = 34n;
+console.log(typeof himanshu);
+console.log(number+3n);
+
+2. Non - Primitive 
+
+
+Global, Block and Functional
+                Redeclaration       Reassignment        Hoisting    TDZ
+var - Global        Allowed         Allowed                 Yes     No
+Let - Block         not allowed     Allowed                 Yes     Yes
+const - block       not allowed     NOT ALLOWED             Yes     Yes
+
+Hoisting - It is a default behaviour of JS where variable and functions are moved to the top of their scope. 
+when created with var a = 10, then it hoist as a= Undefined
+
+but if you creates with let,const  a = 10, it is hoist but not initialized
+Temporal dead zone - time period before initialization
+
+
+Operators 
+1. Arthmetic - +, -, /,*,%,**, ++, -- 
+2. Assignment =  
+3. Comparison 
+4. Logical 
+
+
+
+
+Damodar SIr Class
+pwd - print working directory
+ls - listing files  ---> for windows  - dir
+mkdir (file_name) - making directory
+cd  (path)- change directory
+rmdir (file_name)- remove directory 
+del (file_name) - deletes a file ---> e.g - del test.txt
+copy (where file is present - file_path) (where to paste- path) ---> e.g - move test.txt documents\
+
+
+for making files - Windows - New-Item app.py
+                    Mac/Linux - touch 
+
+

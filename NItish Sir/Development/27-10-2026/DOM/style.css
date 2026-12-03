@@ -1,0 +1,76 @@
+
+.orange{
+    border: 2px solid black;
+    height: 50px;
+    width: 240px;
+    background-color: rgb(255, 115, 0);
+    
+}
+.green{
+    border: 2px solid black;
+    height: 50px;
+    width: 240px;
+    background-color: green;
+
+}
+
+.White{
+    border: 2px solid black;
+    height: 50px;
+    width: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle{
+    /* display: flex; */
+    /* border: 2px solid blue;
+    border-radius: 50px; */
+    height: 50px;
+    width: 50px;
+    /* top: 2px; */
+}
+
+.circle img {
+    position: relative;
+    bottom: 5px;
+}
+
+/* .hello_span{
+    border: 2px solid black;
+    text-align: center;
+    background-color: red;
+    height: 100px;
+    width: 100px;
+}
+
+
+h1{
+    background-color: red;
+    /* display: inline; */
+.stick{
+    border: 2px solid black;
+    height: 135px;
+    display: flex;
+    height: 240px;
+    width: 10px;
+    background-color: brown;
+}
+
+.flag{
+    display: flex;
+}
+
+.flag_container{
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* visibility: hidden; */
+}
+
+
+.hidden{
+    visibility: hidden;
+}

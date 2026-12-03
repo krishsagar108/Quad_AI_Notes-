@@ -1,0 +1,114 @@
+Types of Data & Condensation 
+
+
+Types of Data
+1. Number
+2. Text 
+3. Ordinal 
+4. Cardinal 
+
+10-09-2026 
+1. Structred Data - e.g - Tables
+2. Unstructured Data  - e.g - Video
+---> 
+How images is data set - pixels , stored in table, matrices 
+
+Machine  - Numbers
+Humans - Name
+
+Problem with finding with Name 
+--> Many would have similar name then we have to take other parameters also. 
+
+
+Why is Data Important
+--> 
+
+What is Data collection
+-> Data collection is the process of systematically gathering information to answer questions, solve problems, or build predictive models. 
+ -  Decriptive 
+ -  Diagnostic 
+ -  predictive
+ -  Prescriptive 
+
+Questions beforeCollecting data 
+
+ " GIGO ---> Garbage In Garbage Out"
+
+1. What problem are we solving?
+2. What information is needed?
+3. Who will provide the data?
+4. How will it be collected? 
+5. How much data is required?
+6. Is it accurate and reliable?
+7. How will privacy be maintained? --> 
+
+
+Population - A population is the complete group about which we want to draw conclusions includes every single mmember. 
+
+What is Sample? - A sample is a smaller, manageable group selected from the population to represnt it in our study.
+1. Simple Sample - Every member has an equal chance. Like drawing names from a hat. 
+2. Convenience Sampling - Choose whoever is easily available. Fast but can introduce bias. 
+3. Systematic sampling - select every kth member from a list. Structured and easy to apply. 
+4. Stratified Sampling - divide into group, then classify from each. 
+
+
+Simple Random Sampling - Every member of the population has an equal probability of being selected. 
+
+                
+Randomness more - information more. 
+
+Nominal Scale - The nominal scale is used purely for naming or labling cateog.  e.g - Male/  Female  (same value either male or female they don't have any ranking)
+Ordinal Scale - Categories have ranking one is higher other is lower.
+Interval Scale - The interval scale has ordered values with equal, meaningful differenes between them - but no true zero  point. 
+
+Seconday Data  - Secondary data is data that was already collected by someone else for a different purpose, but can be used for a new study or analysis. 
+    - Government reports 
+    research papers 
+    company records 
+    public datasets 
+
+
+Data Representation 
+Tabulation and Graphical Representation of Data 
+
+Analytics - Understanding of cummalative data 
+1. Why Do we need to Present data 
+
+API - Communication done between Fronted and backend is the work of API. 
+
+Tuple - Sending form data 
+Set - For relational Databases. 
+
+Choosing the (Right) Graph
+Bar Chart - Comparing Categories
+Line
+
+
+Types of Chart 
+1. Bar chart(vertical), Column Chart (Horizontal) - Comparison,  
+2. Pie Chart - For fractional data from one whole e.g -> how much one uses his time in one day for particular task
+3. Line Chart - Trends, 
+4. Area Chart - Area under Line chart, one the change from line chart is asthetics. 
+5. Histograms - Distributions, we give only one axis and frequency become the other axis.                               
+6. Scatter 
+
+
+Pie Chart 
+- While making pie chart, we make a base by taking x- axis, then mark angles accordingly. 
+- Formula Angle = (Category/Total) * 360
+-    
+
+
+Line 
+
+
+ 
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,21 @@
+Why we write semicolon in java scripts and why it runs even after we don't write 
+Yes, it works because JavaScript has a built-in feature called Automatic Semicolon Insertion (ASI). The JavaScript engine automatically inserts semicolons behind the scenes when it parses your code.However, relying entirely on ASI can occasionally cause silent, hard-to-find bugs because the engine guesses where they should go based on line breaks.Here are the two major risks of omitting semicolons:
+1. The return Statement TrapIf you place your return value on a new line, JavaScript inserts a semicolon immediately after return. This makes the function return undefined instead of your object.
+What you write:
+javascript
+
+function getUser() {
+  return
+  { name: "Alice" }
+}
+Use code with caution.How JavaScript interprets it:
+javascript
+function getUser() {
+  return; // ❌ Semicolon added here automatically!
+  { name: "Alice" }; // This code is ignored
+}
+Use code with caution.
+2. The Next Line Starts with [ or (If a line ends without a semicolon, and the next line begins with a parenthesis ( or a bracket [, JavaScript assumes they are part of the same statement. This often results in a TypeError.What you write:javascriptconst user = "Alice"
+[1, 2, 3].forEach(num => console.log(num))
+Use code with caution.How JavaScript interprets it:javascriptconst user = "Alice"[1, 2, 3].forEach(num => console.log(num)); // ❌ Error!
+Use code with caution.JavaScript thinks you are trying to access a property on the string "Alice" using index brackets.SummaryIt works 95% of the time because ASI is smart.Modern teams often use code formatters like Prettier to automatically handle semicolons, ensuring code consistency across projects.

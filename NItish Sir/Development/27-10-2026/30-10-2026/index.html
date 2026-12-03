@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .container{ 
+            display: flex;
+            justify-content: space-between;
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+    <div class="container">
+        <div class="box">Box</div>
+        <div class="box">Box</div>
+        <div class="box">Box</div>
+        <div class="box">Box</div>
+        <div class="box">Box</div>
+        
+    </div>
+    <h1>Mind is your greatest Enemy</h1>
+    <h1>Mind is Very Restless</h1>
+    <h1></h1>
+    <button id="change_color">Change Color</button>
+    <script>
+        
+        let box = document.getElementsByClassName("box");
+        console.log(box);
+        
+        for (let index = 0; index < box.length; index++) {
+            box[index].innerHTML = `Box ${index+1}`
+            box[index].style.color="red";   
+            box[index].style.backgroundColor="yellow";   
+        }
+        
+        let h1 = document.getElementsByTagName("h1");
+        for (let index = 0; index < h1.length; index++) {
+            h1[index].style.color = "red"
+            
+        }
+        
+        let btn = document.getElementById("change_color");
+        btn.addEventListener("click",(e)=>{
+            box
+        })
+        </script>
+</body>
+</html>
+
+
+

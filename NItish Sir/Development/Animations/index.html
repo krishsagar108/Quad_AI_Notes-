@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bouncing Ball</title>
+</head>
+<style>
+    .buttons{
+        width: 80vw;
+        display: flex;
+        justify-content: center;
+    }
+
+    .buttons button{
+        background-color: black;
+        color: white;
+        width: 80px;
+        height: 50px;
+        border-radius: 26px;
+    }
+    .space {
+
+        display: flex;
+        height: 60vh;
+        width: 78vw;
+        background-color: blue;
+        justify-content: start;
+        align-items: end;
+    }
+
+    .x-movement {
+        animation: x-axis 6s linear infinite alternate;
+        /* animation: rotation 0.5s linear 0s infinite alternate-reverse; */
+    }
+
+    .ball {
+        background-color: rgb(232, 220, 220);
+        height: 80px;
+        width: 80px;
+        border-radius: 46px;
+        animation: upward 0.5s cubic-bezier(0.16, 0.75, 0.58, 1) 0s infinite alternate-reverse;
+    }
+
+    .ball img {
+        animation: rotation 6s linear infinite alternate-reverse;
+        width: 80px;
+        height: 80px;
+    }
+
+    @keyframes rotation {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(-360deg);
+        }
+    }
+
+    @keyframes upward {
+        from {
+            transform: translateY(0px);
+        }
+
+        to {
+            transform: translateY(-300px);
+            /* transform: translateX(300px); */
+        }
+    }
+
+    @keyframes x-axis {
+        from {
+            transform: translateX(0px);
+        }
+
+        to {
+            transform: translateX(73.4vw);
+        }
+    }
+</style>
+
+<body>
+
+    <div class="space">
+        <div class="x-movement">
+            <div class="ball"><img src="image.png" height="80px" alt=""></div>
+        </div>
+    </div>
+    <div class="buttons">
+        <button class="play" style="margin: 10px;">Play</button>
+        <button class="Pause" style="margin: 10px;">Pause</button>
+        <button class="Reset" style="margin: 10px;">Reset</button>
+
+    </div>
+
+    <script>
+        let playbtn = document.querySelector(".play");
+        let pausebtn = document.querySelector(".Pause");
+        let resetbtn = document.querySelector(".Reset");
+
+        let animatedElements = document.querySelectorAll(
+            ".x-movement, .ball, .ball img"
+        );
+
+        playbtn.addEventListener("click", function () {
+            animatedElements.forEach(function (element) {
+                element.style.animationPlayState = "running";
+            });
+        });
+
+        pausebtn.addEventListener("click", function () {
+            animatedElements.forEach(function (element) {
+                element.style.animationPlayState = "paused";
+            });
+        });
+
+        resetbtn.addEventListener("click", function () {
+            animatedElements.forEach(function (element) {
+                element.style.animation = "none";
+            });
+
+            // Allow the browser to apply the reset before restoring animations.
+            void document.querySelector(".ball").offsetWidth;
+
+            animatedElements.forEach(function (element) {
+                element.style.animation = "";
+                element.style.animationPlayState = "running";
+            });
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: grey;
+        }
+        .inline * {
+            border: 2px solid black;
+            margin: 2px;
+            padding: 4px;
+        }
+        *{
+            margin: 0;
+            padding: 0px;
+        }
+
+        div *{
+            border: 4px solid black;
+            margin: 2px;
+            background-color: yellow;
+        }
+        .block{
+            height: 40vh;
+            background-color: violet;
+        }
+
+        .box-model{
+            height: 50px;
+            width: 100px;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="block">
+        <h2 style="background-color: red;">Block Elements</h2>
+        <p>Div</p>
+        <p>H1</p>
+        <p>p</p>
+        <p>ul</p>
+        <p>tables</p>
+        <p>form</p>
+        <p>ol</p>
+    </div>
+    <div class="inline">
+        <h2 style="background-color: red;">Inline Elements</h2>
+        <span>a</span>
+        <span>b</span>
+        <span>strong</span>
+        <span>span</span>
+        <span>button</span>
+        <span>label</span>
+        <span>text area</span>
+        <span>em</span>
+        <span>i</span>
+        <span>img</span>
+        <span>centre</span>
+    </div>
+    <div class="box-model">
+        <div class="margin">
+            <div class="padding">
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>

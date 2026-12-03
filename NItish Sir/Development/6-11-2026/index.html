@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="box">
+        <img src="bulb_off.jpeg" alt="">
+
+    </div>
+    <button id="btn" onclick="toggle()" >On</button>
+    <script>
+        
+        let box = document.getElementsByClassName("box")[0]
+        let btn = document.getElementById("btn");
+        // onbtn.addEventListener("click",()=>{
+        //     box.innerHTML = `<img src="bulb_on.jpeg" alt="">`
+        //     onbtn.innerHTML = "Off"
+        // })
+
+        function toggle(){
+            console.log("I am Clicked");
+            
+            if (btn.innerHTML=="On"){
+                box.innerHTML= `<img src="bulb_off.jpeg" alt="">`
+                btn.innerHTML=="Off"
+            }
+            else if (btn.innerHTML=="Off"){
+                box.innerHTML= `<img src="bulb_off.jpeg" alt="">`
+                btn.innerHTML=="On"
+            }
+        }
+        
+    </script>
+</body>
+</html>

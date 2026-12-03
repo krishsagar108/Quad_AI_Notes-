@@ -1,0 +1,528 @@
+Effective Communication - :
+
+    - Our communication should be that it should have an outcome. 
+    - A type of communication which results in positive outcome. 
+    - to have an effective communication - 7 C's of Communication
+
+
+    1. Clarity: - 
+                        - (clear) Our communication should be crystal clear. Our intension should clearly reach to the receiver.
+
+                        e.g -> While presenting in meeting to heads of the company.--> we should clearly speak
+    
+    2. Conciousness :-   
+                        - We should think while forming a message, 
+                        - We should know that, that which word we would properly tells to the receiver what we want to tell them. 
+                            e.g - one person is 
+
+                        e.g ->  Any Juniour had did somethings wrong in the project ---> telling him suggestions, Our messeage should not let him feel that i am scolding him. 
+
+    3. Concreteness :- 
+                        - Try using facts, figures and supporting data. 
+                        - This gives that what we are speaking is not fake or we have made our own. 
+                        - Cleares our message. 
+                        - Prove what we say.
+                        - Provides authenticity. 
+                        - Avoides vague statements  
+
+                        e.g -> While talking to sales manager that,  why we should employee for sales mens during festive season with telling 
+                                previous year stats about increase in sales during that time. 
+
+
+Note -; Suppose interviewer asks you why you want to join our company-> Do research about the company before. and use facts, figured data statements. 
+
+    4. Correctness :- 
+                        - Grammar, spelling mistakes, Form, Structure.
+                        - Accuracy
+                        - Accurate stament -> clearity of intenstions --> sending consciously message --> concreteness will automatically come. 
+
+                        e.g -> while writing email about requesting for approval of the changes in project.  
+
+
+    5. Consideration :- 
+                        - see how audience is receiving the message
+                        - avoiding the things which could hurt or misunderstood by the receiver. 
+                        - understanding the mindset of the other person. 
+                        - understanding the emotions of the receiver. 
+                        - Culture differences. because may other person may have another upbringing.
+
+                        e.g ->  
+
+    6. Completeness  :- 
+                        - we should not speculate, if we don't get full information
+                        - Not acting by listening to one side only. 
+                        - Our message may be misinterpreted if we don't complete it. 
+                        - Always see both sides of the coin. 
+
+                        e.g -> In organisation, suppose X complains about the Y person who stopped him using printer by telling him ("Don't use this printer"). And X very angrily and emotionaly  goes to complain about Y to the manager. When manager had conversation with Y that why did he stopped X from using printer. Y said that printer was giving electrical shocks, so he stopped X.
+
+                            - So here if manager hadn't listened from the Y's side, he would have taken wrong decision. 
+
+
+    7. Courtesy     :- 
+                        - Polite, friendly nature
+                        - Effective Communication could not be there if we have grudes. 
+                        - we have image of ourselves in minds of other person.
+                        - Other person would react in behalf of that image.     
+                        - if we get to know that, some person is feeling negative for our selves --> we should go for clearity. 
+                        - Specially while taking to our juniors --> Maintain politeness -->
+                                    --->  they are not your servant. They are servant of company and you are also servant of that company. 
+
+                        e.g -> While doing any project where juniors and seniors are working together. both should maintain friendly nature while working, 
+
+
+Communication Methods 
+
+
+For a product
+1. In Product Messaging 
+    - This is the brief, 
+    - this is to interact directly with the user, clarify value and guide them   through the feature 
+    - e.g - Update announcements, feature annoucements 
+    - 
+
+2. Email Compaigns -
+    - Distribute  
+
+3. Social Media Polls & engagement 
+    - finding what service is needed to which people 
+
+4. Presentation & Demos 
+    - Showcase use cases, tangible benefits and differentiation from competitors 
+
+
+
+Everyday communicaton at your workplace.
+
+        - Use polite greetings and closures.
+        - Give constructive feedback respectfully. ---> Give feedback which will be useful to the other person. 
+        - Avoid interrupting  and listen actively(understand words and what emotion it is send)
+            - if we sneeze we should say sorry. 
+            - If one is saying either rubbish. let them complete then you continue. 
+
+        - Respond to messages in atimely manner. 
+            - Suppose client had asked something. and you can't do without asking your seniors. Then tell them - to we are asking to our seniors and we would let you know soon. 
+
+        - Use appropriate channel 
+            - we mails are not responded or the task is hanged on 
+                ---> Switching to different channels like calls,whatsapp
+                ---> Immediately tagged the person in thee group. 
+                
+
+        - Be clear and concise 
+
+
+Polite Communication: the difference between Request vs Permission
+
+    Permission                              Request
+        - approval                              - 
+        - consent
+        - 
+
+
+
+
+
+1. Electric bulb
+2. Computing 0s and 1s 
+3. Computer understand voltage not words. 
+4. and ASCII value. 
+5. Machine doing maths. 
+6. What if computer understand english 
+    - Complier as a translator. 
+    - Which translated 
+
+
+7. Cobol
+8. Compiler and interpreter. 
+9. Garbage collection - programmer   no tension of memory 
+10.Development of C. 
+11. Creation of Unix. 
+12. used to change directories. 
+
+13. What if C could 
+    - Object, classes, inheritance. 
+
+
+14. C++ taking over the world
+    - Games, databases, engines 
+
+15. 1982 everynerd, know how to do basic coding. 
+    - 
+16. Code should be like thought.
+    - we get python .
+    - 
+
+17. programme should run everywhere 
+    - we get java. 
+
+18. creation of javascript. small, temporary. 
+
+
+Resume Building 
+
+    - Add Relevant things. 
+    - add skills relevant to the position. 
+    - Highlight the point which will make you different from the other candidate. 
+    - Soft Skills :- Teamwork, leadership, communication. 
+                    List out some proves that where you have used your softskills. 
+    
+
+    Work experience / interships / progjects
+        1. Work experience - relevant to the position. 
+            -- if the working experience is not relevant to the position then put in the intership. 
+
+        2. Internship - OJT 
+        3. Projects - other project like personal or Hackathon projects 
+
+
+    Achievements 
+        - you have worked but it is not have certification. 
+        
+
+
+
+
+Note Making 
+1. First Meeting with the client 
+    - List all the demands of the client. 
+        - checking if the listed item is compatible. 
+            --> Recommendation of the services.  
+
+    - 
+    
+
+
+
+2. Note Making is personalized. 
+    - Personalizatio is very important 
+    - You can write in refined version. --> For sending M-O-M
+    - 
+
+
+
+Activity 1: Active Listening with Note. 
+
+CAUSE MODEL OF Teamwork
+
+1. Climate -
+    - Friendly Boundary.
+    - Creating a positive supportive team environment where all members feel valued. 
+    - members should not have to hesistate for asking stupid question relevant to the project or task. 
+    - at the same time, it prevent them to not to ask irrelevant quesitons 
+
+2. Action 
+    - 
+    - Members should participate actively. 
+    - share responsibilites, and contribute to group outcomes. 
+
+3. Understanding 
+    - Understanding the objective - end goal, for what purpose the team is working on. 
+    - understanding what members condition is, whether he wants to work for higher purpose. 
+        e.g ---> if a person was previously working on Frontend and he wants to do experiment with backend. so if the leader doesn't give opportunity to grow. 
+
+    - Objective is not always Monetary.
+
+
+4. Support 
+    - Providing mutual help
+    - giving contructive feedback rather than demoralizing them. Tell them how can the things could be solved. 
+    - Encouraging the team members.
+
+
+5. Effectiveness
+    - Evaluating team performance. 
+    - growth of each and member and as a team. 
+    - each member should get their benefits. 
+    - incentive, increament
+    - Non monetary - you gave them opportunity. 
+
+
+
+Summary 
+1. Make good environment 
+2. Make everyone participate 
+3. If they are not working - understand what the reason is 
+4. Provide support for it 
+5. make sure that they get result. 
+
+
+
+Real- World analysis for Cause Model.
+
+1. In business, teamwork drives project success, innovation, and efficinecy. 
+2. In healthcare, effective teamwork among staff leads to better patient outcomes. 
+3. In sports, teamwork is essential for winning, as it requires startegies collaboration. 
+
+
+Collaboraition for Goals.
+
+1. Collective Goal Setting
+2. Open Communication
+3. Division of Labour
+4. Mutual Support       - What other party needs and provide help. 
+5. Accountability       - If you had did worng - you have to accept. ----> , It is always two sided. the person did and the person in team should handle the team. Instead of creating chaos. 
+6. Transparency         - Letting all member should know the objective purpose and their work and what result we want.
+                            # Important 
+
+
+---------Share Holders vs Stakeholders ------------------------------------------------------------------------------------------------------------------------
+
+Shareholders - 
+    - A shareholder (stockholder) is a type of stakeholder who owns shares in a company and is primarily interested in financial returns. 
+    - Person who is giving some money to get some ownership. 
+    - Major shareholder have decision power. 
+    - Minor shareholder does not have power in decision making, They have right of data but not to question why this thing 
+    - Public - Company, whose share is available to anyone. 
+    - Private - 
+
+
+Stakeholder -
+    - stake means ()
+    - Person who are responsible for the working of the company
+    - company is dependent or get impact through person --> stakeholder. 
+    - who have an interest in the company's working or is affected by it. 
+    - Stakeholder have responsibility, 
+    - e.g - Amazon (public) - 
+        total number of shares approx -  10.81 billion shares.
+    -  
+
+
+Shareholder & Stakeholder ---> mutual gain 
+While making or changing any policy shareholder should keep in mind about the benefit of the stakeholder(his employees)
+Stakeholder should keep in mind that ---> I am getting benefit by working and if shareholder get benefited, I (stakeholder) will also get benefitted. 
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+external stakeholder  - These stakeholders are not part of the organization but are affected by or can affect its activities. 
+
+Types of  external Stakeholder
+1. Government & Regulatory Bodies 
+    - Authorities that establish legal frameworks and ensure compaliance with laws. 
+    1.
+
+2. Local communities 
+    - Residents or groups in the vicinity of the organization who may be affected by its operations. 
+
+3. Society at large 
+    - Customers or Potential Customers 
+    - The broader public influenced by the organization
+
+4. Customers / Client 
+    - Individuals or organizations who purchase and use the organization's prodcuts or services. 
+
+
+5. Suppliers / Vendors 
+    - Entities that provide the resources, materials, or services needed for operations. 
+
+
+6. Creditors 
+    - Banks or financial institutions that lend money or extend credit.
+    -  Money to money 
+    - they lend money and want money not shares 
+    - People who are directly or indirectly 
+
+Internal Stakeholders 
+- These are individuals, groups, or entities within the organization who are directly involved in its operations and outcomes. 
+
+1. Employees -  
+2. Board of Directiors - Governing body responsible for strategic decisions and oversight. 
+
+        Relationship between employees and BOD 
+            - Employees gives data and BOD make decisions 
+            - so there correlation should be very good. 
+            - Department heads 
+
+3. Owners
+    - Indivuals or groups who legally own the organization, such as sole properitors or partners. 
+    - How it is different from Board of Directors --> Legally BOD only holds share but they don't hold ownership. 
+
+
+4. Investors / Shareholders 
+    - 
+
+
+TVS  - Thirukkurungudi Vengaram Sundram
+
+Product: TVS Ronnin - Unscripted features upgradation 
+
+- We have commuter, Sports and scooters 
+- We lack a Retro, scrambler Bikes
+- 
+
+
+What costumers are demainding 
+1. Sixth Gear 
+2. Subtle Colors 
+3. Seat size should be more 
+4. Mud guard problem 
+5. 
+
+
+
+q
+
+
+Primary Stakeholders - Customers, investors, who are largely impacted 
+Secondary Stakeholders. - Suppliers, media houses, whose 
+
+
+
+Resume 
+name size - 11.5 
+about education - 11
+content - 10 or 10.5
+
+
+projects 
+project name highlight - programming language tools 
+three lines
+1. first and second explaining the project
+2. third and fourth --> what learnt while doing the project 
+
+
+
+TREAT  - Technique to Manage Stakeholders
+- 
+
+T - Track 
+    - It means to identify everyone who has an interest in or can be affected by your project. 
+    - Interest(Internal) and Impact(External) 
+    - Healthy Compotition 
+    - Constructive Feedback
+    - e.g - Team A and Team B are working on same product but differently 
+        - One is giving profit of 5% other 2% 
+        - so giving feedback so they can grow, and they don't feel inferior.
+
+    - e.g - A person from Team B had did something wrong. 
+        - If upper level don't do justice then 
+        - There team members even though they are knowing the their team member is wrong. 
+        - They could not do anything. 
+
+    - Company Reputation 
+        -  This means that indivuals are also connected, how company is reputed 
+        - E.g - A Company had failed in one 
+
+
+R - Rank 
+    - We rank Projects
+    - Deviation between planning and Real Implementation 
+    - Less Deviation More Ranking 
+    - Deviation in these things 
+        - Issues - No of Days 
+        - Budget Constraints 
+        - Features - Not according to the agreement 
+
+
+E - Engage 
+    - Reporting or trying to communicate to the stakeholder (Internal or External)
+    - CEO --> Executing --> Managing directors --> Senior Manger --> Jr Manager --> Team Leader --> Employees
+    - If Employee could directly talk with CEO all the time 
+        - Might they don't respect the other authorities 
+        - Open communication is there, if the very upper authority is not cooperating with us then we could send email to his senior.
+    - 
+
+
+
+A - Adapt 
+    - Stakeholder are Dynamic (They may change over time).
+        - Employee 
+        - Executive and Managerial --> (when they have higher reason to leave)
+        - CEO/ Owner - 
+        - External Stackholder -- Very least Dynamic element. 
+
+    - Their interests, influence, and even who they can change over time
+    - You need to be flexible and adjust your approach. 
+    e.g - 
+        Flexible hours, WFH, 
+        - Outcome is good when the work is done by Freewill 
+        - 
+
+
+
+T - Track
+    - Keep the cycle goes on 
+    - Again, Tracking , Ranking, Engaging, Adapting 
+
+
+
+T - Track: Identify stakeholders and continuously monitor their interests, expectations, influence, and involvement.
+R - Rank: Prioritize stakeholders based on their power, influence, interest, and importance to the project.
+E - Engage: Communicate and interact with stakeholders according to their needs and expectations.
+A - Adapt: Adjust your communication and management strategies based on changing stakeholder needs or situations.
+T - Track Again: Continuously monitor stakeholders to identify changes in their expectations, influence, or engagement.
+
+
+
+
+Conflict Management
+
+
+Conflict - Disagreement in interest 
+Why We Resolve --> The work needs to be done 
+
+How to Resolve
+    - Maturity
+    - Experience
+
+HomeWork - Case Study 
+
+A Company name XYZ, Works for IT Solutions, In which a employee named Maria is a Tester. 
+On Saturday, She had a conflict with her manager Mr X.  The Conflict was about her performance review, 
+according to her, She has contributed in 3 major projects and 5 Minor projects. In the last four months. 
+According to Mr X, The team leader has reported only 3 contributions from Maria, That too only Minor Projects. 
+
+As The Senior Manager, How would you resolve this issue. 
+
+
+
+-- First I would find the thruth by seeing the work report of all the days of the week and find dispirancies. 
+-- Taking with other team members 
+-- Finding the root of the  conflict,
+-- After finding who was More wrong, Talking with him or her and telling them to cooperate 
+-- Lastly, If they are not willing to work with him or her, then changing their team 
+-- 
+
+
+
+- Talking with Maria and taking evidence from Her , How he had worked in 8 projects
+    - Seeing email of her testing. 
+    - if She had tested the project ---> then she would have reported also about things are fine or any bug is there for each project. 
+
+
+1. If Maria --> Found not guilty 
+
+Finding the reason why Mr X did this 
+-- May be he got offended other by miscommunication. 
+-- Or Maria had did something which harmed Mr X. 
+-- 
+
+
+
+Daimaa - An product for finding Household help e.g - Maids, Cooks, Baby siter, Caregiver 
+
+Non Technical 
+
+
+Technical 
+
+
+-----------------------------Can be solved without any external Help--------------------------------------------------
+1. Proper Time ---> Scheduling, Discipline   
+2. Doubting in --> Should I make it in plain vanilla HTML CSS JS or Use React 
+
+
+------------------------------------Tech - Third Party ------------------------------------------------
+1. Creating Design: Lack of creativity
+2. Designing System --> Which database to use , SQL or NoSQL 
+3. Backend ---> Lack of skill, Don't know how to implement it. 
+
+
+------------------------------Third Party Human Interference ------------------------------------------
+1. Doubt: If it is needed or not, ---> Social Media,
+2. Legal Issue: How could i ensure the safety of both Worker and Customer 
+3. How should I advertise it. 
+
+
+

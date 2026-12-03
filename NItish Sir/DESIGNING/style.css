@@ -1,0 +1,10 @@
+*{
+    box-sizing: border-box;
+}
+
+
+
+.bookmarks a{
+    padding: 2px;
+    border: 2px solid black;
+}

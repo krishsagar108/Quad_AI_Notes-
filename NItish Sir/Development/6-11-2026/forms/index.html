@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+
+        <label for="UserName">Username: 
+            <input id="UserName" type="text">
+        </label><br>
+        <label for="Admission">Password: 
+            <input class="password" id="password" type="password">
+        </label><br>
+        <button class="submit" onclick="getData()" type="button" id="submit">Submit</button>
+    </form>
+    <div class="box">
+
+    </div>
+        <script>
+
+            // let btn = document.getElementById("submit");
+            // btn.addEventListener("click",()=>{
+            //     event.preventDefault(); 
+
+            //     let username = document.getElementById("UserName").value;
+            //     let password = document.getElementById("password").value;
+            //     console.log(username,password);
+                
+                
+            // })
+            function getData(){
+                // event.preventDefault(); 
+                let username = document.getElementById("UserName").value;
+                let password = document.getElementById("password").value;
+                console.log(username,password);
+                let box = document.getElementsByClassName("box")[0]
+                box.innerHTML = `${username} ${password}`
+
+            }
+            
+            </script>
+</body>
+</html>

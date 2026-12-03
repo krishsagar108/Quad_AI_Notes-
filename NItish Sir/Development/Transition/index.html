@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+        .box{
+            width: 50px;
+            height: 50px;
+            background-color: yellow;
+            /* transition-property: all;
+            transition-duration: 3s ;
+            transition-timing-function: cubic-bezier(1,-0.3, 0, 1.25);
+            transition-delay:1s; */
+            transition: all 3s ease-in-out 1s;
+
+        }
+        .translate{
+        transform: translateX(10vw) translateY(10vh);
+        background-color: blue;
+        scale: 2;
+        }
+</style>
+<body>
+    <div class="container">
+        <div class="box">
+            Box
+        </div>
+        <button class="play">
+            Play
+        </button>
+        <button class="reverse">
+            Reverse
+        </button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
