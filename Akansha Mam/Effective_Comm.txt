@@ -526,3 +526,34 @@ Technical
 
 
 
+Conflict Management 
+
+Cause of Conflicts 
+The Nature of Conflict
+1. Differences in goals or priorities 
+    -  Two person working in a team, One may have more priority in making his personal project rather than the project on which both or working. 
+
+2. Personality clashes 
+    - On person report his work at the deadline without being notified, other asks for extension. 
+        - 
+3. Limited Resources 
+    - budget contraints, human skill constraints, not limited time,
+    - not enough information about what to deliver 
+    - Most faced conflict
+
+4. Differing values or beliefs 
+    - While working together, 
+
+5. Misunderstanding poor communication 
+    - One team member who works on Designing,So Team Leader had given him the neccessary details to design it and told him to make figma. 
+    - but he only knows designing in Canva, and he didn' t tell his leader that the he does n't know how to use Figma.
+    - Due to this his work is getting delayed. 
+
+
+6. Unclear roles and responsibilities 
+- In a team of Four Member 1. Designer 2. Developer 3. Tester  4. Pipeline manager  
+- due to some issue Tester had gone and all team members know this 
+- If team leader think that All the other member know that Tester is not working with us and expect the Developer to also do testing 
+- If Team Leader don't define what responsibilites is related to which member. and expect they would do.  --> Leads to Conflict 
+
+
