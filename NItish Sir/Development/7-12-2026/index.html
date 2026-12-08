@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        *{
+            box-sizing: border-box;
+            padding: 0px;
+            margin: 0px;
+        }
+        body{
+            background-color: grey;
+        }
+
+        /* .box{
+            height: 10vh;
+            width: 10vw;
+            border: 2px solid black;
+            background-color: aqua;
+        } */
+        .container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            border: 2px solid yellow;
+            position: relative;
+            /* bottom: -100px; */
+        }
+        .box{
+            display: absolute;
+            
+        }
+
+        img {
+        height: 200px;
+        width: 200px;
+        object-fit: cover;
+        border: 2px solid black;
+    }
+
+        #img5 {
+        position: absolute; /* Required for z-index to work */
+        z-index: 2;
+        /* name | duration | timing-function | delay | iteration-count | direction | fill-mode | play-state */
+        animation: slideDown 1.5s ease-in-out 0.5s infinite alternate forwards running;
+}
+
+        #img3 {
+            position: absolute;
+            /* z-index: 3; */
+            animation: slideLeft 1.5s ease-in-out 0.5s infinite alternate forwards running;
+
+        }
+        #img2 {
+            position: absolute;
+            /* z-index: 3; */
+            animation: slideRight 1.5s ease-in-out 0.5s infinite alternate forwards running;
+
+        }
+
+        #img4{
+            position: absolute;
+            animation: slideUp 1.5s ease-in-out 0.5s infinite alternate forwards running;
+
+        }
+
+
+        #img1{
+            position: absolute;
+            /* animation: whenOut 1.5s ease-in-out 0.5s infinite alternate forwards running; */
+            
+            z-index: 5;
+        }
+        
+        img1:hover{
+                height: 220px;
+                width: 220px;
+        }
+
+        /* Define the downward movement */
+        @keyframes slideDown {
+            0% {
+                transform: translateY(00px);
+            }
+            100% {
+                transform: translateY(220px); /* Adjust 30px to control how far down it slides */
+            }
+        }
+        @keyframes slideUp {
+            0% {
+                transform: translateY(0px);
+            }
+            100% {
+                transform: translateY(-220px); /* Adjust 30px to control how far down it slides */
+            }
+        }
+
+        @keyframes slideLeft {
+            0%{
+                transform: translateX(0)
+            }
+            100%{
+                transform: translateX(-220px);
+            }
+        }
+        @keyframes slideRight {
+            0%{
+                transform: translateX(0)
+            }
+            100%{
+                transform: translateX(220px);
+            }
+        }
+        @keyframes whenOut {
+            0%{
+                height: 220px;
+                width: 220px;
+                /* transform: translateX(0) */
+                
+            }
+            100%{
+                /* transform: translateX(220px); */
+
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- <div class="box box1">Box1</div>
+        <div class="box box2">Box2</div>
+        <div class="box box3">Box3</div>
+        <div class="box box4">Box4</div> -->
+        <img id="img1" src="1.jpg" alt="">
+        <img id="img2" src="2.jpg" alt="">
+        <img id="img3" src="3.png" alt="">
+        <img id="img4" src="4.png" alt="">
+        <img id="img5" src="4.png" alt="">
+    </div>
+</body>
+</html>
