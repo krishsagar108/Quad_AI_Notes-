@@ -414,6 +414,10 @@ R - Rank
         - Budget Constraints 
         - Features - Not according to the agreement 
 
+    - Influence of the project on the which people. Ranking on that basis. 
+    - kis person ke  kaam se project pe kitna effect hota hai 
+    - Kis person pe project ke success ya fail honne ka effect ayega. 
+
 
 E - Engage 
     - Reporting or trying to communicate to the stakeholder (Internal or External)
@@ -439,19 +443,27 @@ A - Adapt
         - Outcome is good when the work is done by Freewill 
         - 
 
-
+    - Flexibility in working 
 
 T - Track
     - Keep the cycle goes on 
     - Again, Tracking , Ranking, Engaging, Adapting 
 
 
+e.g --->    ODISHA HACKATHON 
+            TRACKING - Who want to participate (Identifing whose people are interested in)
+            Rank -  Which person is getting affected by the Hackathon More. 
+            Engage - Talking with all of them. Reporting all of them what work is assinged to them. 
+            Adapt -  Designer is saying he want subscription for Figma agent.  or Some suggestion regarding project, if it is good then implementing it. 
+            Track - Tracking and Monitoring again and tracking their changes in their expectations 
+            
+
 
 T - Track: Identify stakeholders and continuously monitor their interests, expectations, influence, and involvement.
 R - Rank: Prioritize stakeholders based on their power, influence, interest, and importance to the project.
 E - Engage: Communicate and interact with stakeholders according to their needs and expectations.
 A - Adapt: Adjust your communication and management strategies based on changing stakeholder needs or situations.
-T - Track Again: Continuously monitor stakeholders to identify changes in their expectations, influence, or engagement.
+T - Track Again: Continuously monitoring stakeholders to identify changes in their expectations, influence, or engagement.
 
 
 
@@ -548,6 +560,7 @@ The Nature of Conflict
 1. Differences in goals or priorities 
     -  Two person working in a team, One may have more priority in making his personal project rather than the project on which both or working. 
 
+
 2. Personality clashes 
     - On person report his work at the deadline without being notified, other asks for extension. 
         - 
@@ -556,13 +569,17 @@ The Nature of Conflict
     - not enough information about what to deliver 
     - Most faced conflict
 
+    - E.g - In a team Designer wants a subscription of Figma but team leader wants him to do with normal subscription. 
+
 4. Differing values or beliefs 
-    - While working together, 
+    - While working together, A team got project from a social welfare organisation, One team member want to do it free.  
 
 5. Misunderstanding poor communication 
     - One team member who works on Designing,So Team Leader had given him the neccessary details to design it and told him to make figma. 
     - but he only knows designing in Canva, and he didn' t tell his leader that the he does n't know how to use Figma.
     - Due to this his work is getting delayed. 
+
+    - 
 
 
 6. Unclear roles and responsibilities 
@@ -580,6 +597,11 @@ Common conflict management styles
     - They only want justice what they done. 
     - They don't involve in office politics.
     - They don't get affected what other person is getting benefit.
+
+    e.g - Your Team had did a Project which gave a very good outcome. 
+        -  Some Members including you who had worked very hard get increament. 
+        - Some members who did not involve in the project at all still got increment. 
+        - So the members who had worked hard did not complain -> Avoiding (They only want their justice on their work, other person getting benefit or not they don't tension of that.)
 
 2. Accommodating (Teddy Bear)
     - Never let anyone to see YOU as a Teddy Bear
@@ -608,3 +630,16 @@ Common conflict management styles
     - Team Work 
     - Tackle other needs and in return get your needs 
     - Bringing their requirement at their doorstep with your terms 
+
+The Conflict Management Process 
+
+1. Identify & Define the conflict type 
+2. Understand Perspectives - Members involved 
+3. Brainstorm Solutions -Finding the solutions
+4. Evaluate Solutions. -  If solutions had good more then implement else bad is more then leave that solution
+5. Choose a solution - 
+6. Implement and Monitor  - 
+                        - Monitoring the solutions output. 
+                        - Due to many levels , sometimes messeage gets distorted 
+                        - Communicating in written form. 
+
