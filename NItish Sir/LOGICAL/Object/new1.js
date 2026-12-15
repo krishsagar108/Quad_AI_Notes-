@@ -182,23 +182,177 @@
 // obj.name = "Krish"
 // console.log(obj);
 
-let obj = {
-    name:"Real_obj",
-    address: {
-        Branch1:"Patna",
-        Branch2:"Banglore"
-    }
-}
 
-let obj_copy = {... obj}
-obj_copy.address.Branch1 = "Champaran"
+// let obj = {
+//     name:"Real_obj",
+//     address: {
+//         Branch1:"Patna",
+//         Branch2:"Banglore"
+//     }
+// }
+
+// // let obj_str = JSON.stringify(obj)
+// // console.log(typeof obj_str);
+// let obj_2 = JSON.parse(JSON.stringify(obj))
+// console.log(obj_2);
+
+
+// let obj_copy = {... obj}
+// // let obj_copy = Object.assign({},obj)
+// obj_copy.name = "Shallow Copy Obj"
+// obj_copy.address.Branch1 = "Champaran"
+
+// console.log(obj);
+// console.log(obj_copy);
+
+// Output will show changes in both --> because when we make copy using {... obj} it copies l1. not the nested objects. 
+//  It refer the nested objects rather than copying. 
+
+
+// Solution Deep Copy 
+
+// let obj = {
+//     name:"Real_obj",
+//     address: {
+//         Branch1:"Patna",
+//         Branch2:"Banglore"
+//     }
+// }
+
+// let obj_str = JSON.stringify(obj)
+// console.log(typeof obj_str);
+// let obj_2 = JSON.parse(JSON.stringify(obj))
+// console.log(obj_2);
+
+// OR 
+
+// let structured_obj = structuredClone(obj)
+// structured_obj.address.Branch1 = "Champaran"
+// console.log(obj);
+// console.log(structured_obj);
+
+
+
 // console.log(` I am Name from obj_copy ---> ${obj_copy}`);
 // console.log(` I am Name from obj ---> ${obj}`);
 // console.log(obj);
-console.log(obj);
-console.log(obj_copy);
 
 // console.log(obj)
 
 
 // console.log(obj);
+
+
+
+// let obj = {
+//     name:"Rahul",
+//     greet:function(){
+//         console.log('hello',this.name);
+        
+//     }
+// }
+// obj.greet()
+
+// console.log(this);
+// function test(){
+//     console.log(this);
+    
+// }
+// test()
+
+// We have to use a function which is present in the object for another object
+
+// let obj = {
+//     name: "Mukunda",
+//     age: 16,
+//     printDetail: function(){
+//         console.log(this.name);
+//     }
+// }
+
+
+// let obj_2 = {
+//     name: "Hari",
+//     age:"16",
+//     // printDetail:obj.printDetail
+    
+// }
+
+// obj_2.printDetail()
+
+// obj.printDetail.call(obj_2) - When we have to use method present in obj x for obj Y 
+
+// function printDetail(){
+//     console.log(this.name);
+    
+// }
+
+
+// printDetail.call(obj) // --> Function is present outside and we have to use for any object 
+// printDetail.call(obj_2)
+
+
+
+
+// function printDetail(city,area){
+//     console.log(this.name,city,area);
+    
+// }
+
+// let obj = {
+//     name:'Mukunda',
+//     age: 17
+// }
+
+// let obj_2 =  {
+//     name:"Hari",
+//     age:17
+// }
+
+// printDetail.call(obj,'Patna','Rajiv Nagar')
+// let res = printDetail.bind(obj,'Patna','Rajiv Nagar') // ---> We can store by using bind 
+// res()
+
+// printDetail.call(obj_2,'Patna','Digha')
+// printDetail.apply(obj_2,['Patna','Digha']) // -> We can apply this if we want to give arguments in array. 
+
+
+
+// In Java script - evertything is a object. 
+
+
+// let x = 10 
+// // let x = new Number (10)
+// console.log(typeof x);
+// x.
+// let obj = {
+//     name:'Mukunda',
+//     age: 17
+// }
+
+
+// let obj_copy = Object.create(obj)
+// console.log(obj); // This will give blank {}
+
+// console.log(obj_copy.name);
+// console.log(obj_copy.age);
+
+
+// Prototypal inheritance is JavaScript's core mechanism where objects inherit properties and methods directly from other objects, rather than copying blueprints from classical classes.
+
+
+let obj_3 = {
+    city:'Patna'
+}
+
+let obj_2 = {
+    age:17,
+    __proto__:obj_3
+}
+let obj = {
+    name:"abhi",
+    __proto__:obj_2
+}
+
+
+console.log(obj.city);
