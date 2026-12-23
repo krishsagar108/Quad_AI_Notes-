@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Code Viewer</title>
+
+    <style>
+        body {
+            background: #0d1117;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #58a6ff;
+        }
+
+        pre {
+            background: #161b22;
+            padding: 20px;
+            border-radius: 10px;
+            overflow-x: auto;
+            white-space: pre;
+            color: #7ee787;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Assignments Quad AI</h1>
+    <h3>index.html</h3>
+
+    <pre><code id="code">Loading code...</code></pre>
+
+    <script>
+
+        async function get_code() {
+
+            const url = "https://api.github.com/repos/krishsagar108/Assignments_Quad_AI/contents/style.css";
+
+            try {
+
+                const response = await fetch(url);
+
+                if (!response.ok) {
+                    throw new Error("Unable to fetch file");
+                }
+
+                const result = await response.json();
+
+                // Decode Base64 content
+                const binary = atob(result.content.replace(/\s/g, ""));
+
+                const bytes = Uint8Array.from(binary, char =>
+                    char.charCodeAt(0)
+                );
+
+                const code = new TextDecoder().decode(bytes);
+
+                // Display code on webpage
+                document.getElementById("code").textContent = code;
+
+            } catch (error) {
+
+                document.getElementById("code").textContent = error.message;
+
+                console.log(error);
+            }
+        }
+
+        get_code();
+
+    </script>
+
+</body>
+</html>

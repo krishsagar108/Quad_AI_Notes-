@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d1117;
+      --panel: #161b22;
+      --panel-2: #1c2128;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --blue: #4493f8;
+      --green: #3fb950;
+      --purple: #bc8cff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, system-ui, sans-serif;
+      font-size: 14px;
+    }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      min-height: 64px;
+      padding: 12px 28px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      border-bottom: 1px solid var(--border);
+      background: var(--panel);
+      position: sticky;
+      top: 0;
+      z-index: 5;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 16px;
+      white-space: nowrap;
+    }
+    .brand-mark {
+      width: 30px; height: 30px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: #f0f6fc; color: #0d1117; font-weight: 800;
+    }
+    .search-form { display: flex; gap: 8px; width: min(520px, 100%); }
+    .search-form input {
+      flex: 1; min-width: 0; height: 36px;
+      padding: 0 12px; border: 1px solid var(--border);
+      border-radius: 7px; background: var(--bg); color: var(--text);
+      outline: none;
+    }
+    input:focus { border-color: var(--blue); box-shadow: 0 0 0 2px #1f6feb33; }
+    .btn {
+      border: 1px solid var(--border); border-radius: 7px;
+      padding: 8px 13px; color: var(--text); background: var(--panel-2);
+      font-weight: 600;
+    }
+    .btn:hover { border-color: #6e7681; background: #252c35; }
+    .btn.primary { background: #238636; border-color: #238636; color: white; }
+    .btn.primary:hover { background: #2ea043; }
+    main { max-width: 1250px; margin: 0 auto; padding: 30px 28px 70px; }
+    .welcome { text-align: center; padding: 70px 16px; }
+    .welcome .hero-icon { font-size: 46px; margin-bottom: 14px; }
+    .welcome h1 { font-size: clamp(27px, 5vw, 42px); margin: 0 0 12px; }
+    .welcome p { color: var(--muted); max-width: 550px; line-height: 1.7; margin: auto; }
+    .status { color: var(--muted); padding: 24px 4px; }
+    .error { color: #ff7b72; }
+    .hidden { display: none !important; }
+    .profile {
+      display: grid; grid-template-columns: 230px minmax(0, 1fr);
+      gap: 30px; padding-bottom: 26px; border-bottom: 1px solid var(--border);
+    }
+    .avatar { width: 190px; height: 190px; border-radius: 50%; border: 1px solid var(--border); }
+    .profile h1 { margin: 15px 0 4px; font-size: 25px; }
+    .login { color: var(--muted); font-size: 19px; }
+    .bio { line-height: 1.6; margin: 17px 0; }
+    .profile-meta { color: var(--muted); display: flex; flex-wrap: wrap; gap: 13px; margin: 14px 0; }
+    .profile-meta span { overflow-wrap: anywhere; }
+    .stats { display: flex; flex-wrap: wrap; gap: 18px; color: var(--muted); margin-top: 18px; }
+    .stats strong { color: var(--text); }
+    .profile-actions { margin-top: 18px; }
+    .section-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 26px 0 14px; }
+    .section-heading h2 { font-size: 19px; margin: 0; }
+    .repo-count { color: var(--muted); }
+    .repo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .repo-card {
+      border: 1px solid var(--border); border-radius: 8px; padding: 17px;
+      background: var(--bg); min-width: 0;
+    }
+    .repo-card:hover { border-color: #6e7681; }
+    .repo-name { font-weight: 600; font-size: 15px; overflow-wrap: anywhere; }
+    .repo-card p { color: var(--muted); line-height: 1.5; min-height: 22px; margin: 10px 0 16px; }
+    .repo-meta { display: flex; flex-wrap: wrap; gap: 14px; color: var(--muted); font-size: 12px; }
+    .language-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #8b949e; margin-right: 5px; }
+    .repo-open { margin-top: 14px; }
+    .explorer {
+      border: 1px solid var(--border); border-radius: 9px; overflow: hidden;
+      margin-top: 24px; background: var(--bg);
+    }
+    .explorer-head {
+      background: var(--panel); padding: 15px 17px;
+      border-bottom: 1px solid var(--border);
+    }
+    .explorer-title { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: center; }
+    .explorer-title h2 { font-size: 17px; margin: 0; overflow-wrap: anywhere; }
+    .repo-description { color: var(--muted); margin: 8px 0 0; line-height: 1.5; }
+    .breadcrumbs {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 7px;
+      margin-top: 14px; color: var(--muted); overflow-wrap: anywhere;
+    }
+    .breadcrumbs button {
+      padding: 0; border: 0; background: none; color: var(--blue);
+      font-weight: 600; overflow-wrap: anywhere;
+    }
+    .breadcrumbs button.current { color: var(--text); }
+    .file-list { width: 100%; }
+    .file-row {
+      display: grid; grid-template-columns: 28px minmax(0, 1fr) minmax(100px, 1fr);
+      align-items: center; gap: 10px; padding: 11px 16px;
+      border-bottom: 1px solid var(--border); min-height: 45px;
+    }
+    .file-row:last-child { border-bottom: 0; }
+    .file-row:hover { background: #161b22; }
+    .file-icon { text-align: center; font-size: 16px; }
+    .file-name {
+      border: 0; background: none; color: var(--blue); text-align: left;
+      padding: 0; overflow-wrap: anywhere; font-weight: 500;
+    }
+    .file-name:hover { text-decoration: underline; }
+    .file-info { color: var(--muted); font-size: 12px; text-align: right; }
+    .code-panel { margin-top: 24px; border: 1px solid var(--border); border-radius: 9px; overflow: hidden; }
+    .code-head {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 13px 16px; background: var(--panel); border-bottom: 1px solid var(--border);
+    }
+    .code-path { color: var(--text); overflow-wrap: anywhere; font-weight: 600; }
+    .code-meta { color: var(--muted); font-size: 12px; margin-top: 4px; }
+    .code-body { overflow: auto; max-height: 72vh; background: #0d1117; }
+    pre { margin: 0; padding: 18px 0; min-width: max-content; }
+    code { font-family: "JetBrains Mono", monospace !important; font-size: 12.5px; line-height: 1.65; }
+    .code-line { display: flex; min-height: 20px; }
+    .line-number {
+      width: 55px; flex: 0 0 55px; padding-right: 15px;
+      text-align: right; color: #6e7681; user-select: none;
+    }
+    .line-content { padding-right: 22px; white-space: pre; }
+    .empty { color: var(--muted); padding: 28px 16px; text-align: center; }
+    .notice { color: var(--muted); font-size: 12px; margin-top: 20px; line-height: 1.6; }
+    @media (max-width: 700px) {
+      .topbar { padding: 12px 15px; flex-wrap: wrap; }
+      .search-form { order: 2; width: 100%; }
+      main { padding: 22px 14px 50px; }
+      .profile { grid-template-columns: 1fr; gap: 12px; }
+      .avatar { width: 125px; height: 125px; }
+      .repo-grid { grid-template-columns: 1fr; }
+      .file-row { grid-template-columns: 24px minmax(0, 1fr); }
+      .file-info { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" id="homeLink" aria-label="GitHub Explorer home">
+      <span class="brand-mark">GH</span>
+      <span>GitHub Explorer</span>
+    </a>
+    <form class="search-form" id="searchForm">
+      <input id="usernameInput" type="text" placeholder="Enter GitHub username (e.g. torvalds)" autocomplete="off" required>
+      <button class="btn primary" type="submit">Search</button>
+    </form>
+  </header>
+
+  <main>
+    <section id="welcome" class="welcome">
+      <div class="hero-icon">⌘</div>
+      <h1>Explore GitHub profiles</h1>
+      <p>Enter a GitHub username to explore their profile, public repositories, folders, files and source code — all in one place.</p>
+    </section>
+
+    <div id="status" class="status hidden" role="status"></div>
+
+    <section id="profileSection" class="hidden">
+      <div class="profile">
+        <div>
+          <img id="avatar" class="avatar" alt="GitHub profile avatar">
+        </div>
+        <div>
+          <h1 id="displayName"></h1>
+          <div id="login" class="login"></div>
+          <p id="bio" class="bio"></p>
+          <div id="profileMeta" class="profile-meta"></div>
+          <div class="stats">
+            <span>👥 <strong id="followers"></strong> followers</span>
+            <span>·</span>
+            <span><strong id="following"></strong> following</span>
+            <span>·</span>
+            <span><strong id="publicRepos"></strong> repositories</span>
+          </div>
+          <div class="profile-actions">
+            <a id="githubProfileLink" class="btn" target="_blank" rel="noopener noreferrer">View GitHub profile ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <h2>Repositories</h2>
+        <span id="repoCount" class="repo-count"></span>
+      </div>
+      <div id="repoGrid" class="repo-grid"></div>
+
+      <section id="explorer" class="explorer hidden">
+        <div class="explorer-head">
+          <div class="explorer-title">
+            <h2 id="explorerRepoName"></h2>
+            <a id="repoGithubLink" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </div>
+          <p id="repoDescription" class="repo-description"></p>
+          <div id="breadcrumbs" class="breadcrumbs"></div>
+        </div>
+        <div id="fileList" class="file-list">
+          <div class="empty">Select a repository to browse its files.</div>
+        </div>
+      </section>
+
+      <section id="codePanel" class="code-panel hidden">
+        <div class="code-head">
+          <div>
+            <div id="codePath" class="code-path"></div>
+            <div id="codeMeta" class="code-meta"></div>
+          </div>
+          <button id="downloadButton" class="btn">Download file ↓</button>
+        </div>
+        <div class="code-body">
+          <pre><code id="codeContent" class="language-plaintext"></code></pre>
+        </div>
+      </section>
+      <p class="notice">Only public repositories are available without authentication. GitHub API rate limits apply. Very large files may not be previewable here.</p>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+  <script>
+    const API = "https://api.github.com";
+    const state = {
+      user: null,
+      repos: [],
+      repo: null,
+      path: "",
+      currentFileUrl: null,
+      currentFileName: ""
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    function showStatus(message, isError = false) {
+      const status = $("status");
+      status.textContent = message;
+      status.className = "status" + (isError ? " error" : "");
+      status.classList.remove("hidden");
+    }
+
+    function hideStatus() {
+      $("status").classList.add("hidden");
+    }
+
+    async function apiRequest(url) {
+      const response = await fetch(url, {
+        headers: { "Accept": "application/vnd.github+json" }
+      });
+
+      if (response.status === 404) {
+        throw new Error("Not found. Check the username, repository or file path.");
+      }
+      if (response.status === 403) {
+        const remaining = response.headers.get("X-RateLimit-Remaining");
+        if (remaining === "0") {
+          throw new Error("GitHub API rate limit reached. Please wait and try again.");
+        }
+        throw new Error("GitHub denied this request. Try again later.");
+      }
+      if (!response.ok) {
+        throw new Error(`GitHub API error (${response.status}).`);
+      }
+      return response.json();
+    }
+
+    async function loadUser(username) {
+      $("welcome").classList.add("hidden");
+      $("profileSection").classList.add("hidden");
+      $("explorer").classList.add("hidden");
+      $("codePanel").classList.add("hidden");
+      showStatus(`Loading @${username}...`);
+
+      try {
+        const user = await apiRequest(`${API}/users/${encodeURIComponent(username)}`);
+        const repos = await apiRequest(`${API}/users/${encodeURIComponent(username)}/repos?per_page=100&sort=updated`);
+
+        state.user = user;
+        state.repos = repos;
+
+        $("avatar").src = user.avatar_url;
+        $("displayName").textContent = user.name || user.login;
+        $("login").textContent = "@" + user.login;
+        $("bio").textContent = user.bio || "This user hasn't added a bio yet.";
+        $("followers").textContent = user.followers;
+        $("following").textContent = user.following;
+        $("publicRepos").textContent = user.public_repos;
+        $("githubProfileLink").href = user.html_url;
+
+        const meta = [];
+        if (user.company) meta.push("🏢 " + user.company);
+        if (user.location) meta.push("📍 " + user.location);
+        if (user.blog) meta.push("🔗 " + user.blog);
+        if (user.email) meta.push("✉️ " + user.email);
+        $("profileMeta").replaceChildren(...meta.map(item => {
+          const span = document.createElement("span");
+          span.textContent = item;
+          return span;
+        }));
+
+        $("repoCount").textContent = `${repos.length} public ${repos.length === 1 ? "repository" : "repositories"}`;
+        renderRepos();
+        $("profileSection").classList.remove("hidden");
+        hideStatus();
+      } catch (error) {
+        showStatus(error.message, true);
+      }
+    }
+
+    function renderRepos() {
+      const grid = $("repoGrid");
+      grid.replaceChildren();
+
+      if (!state.repos.length) {
+        grid.innerHTML = '<div class="empty">No public repositories found.</div>';
+        return;
+      }
+
+      state.repos.forEach(repo => {
+        const card = document.createElement("article");
+        card.className = "repo-card";
+
+        const title = document.createElement("a");
+        title.className = "repo-name";
+        title.href = repo.html_url;
+        title.target = "_blank";
+        title.rel = "noopener noreferrer";
+        title.textContent = repo.name;
+
+        const description = document.createElement("p");
+        description.textContent = repo.description || "No description provided.";
+
+        const meta = document.createElement("div");
+        meta.className = "repo-meta";
+        if (repo.language) {
+          const language = document.createElement("span");
+          language.innerHTML = '<span class="language-dot"></span>';
+          language.append(document.createTextNode(repo.language));
+          meta.append(language);
+        }
+        const stars = document.createElement("span");
+        stars.textContent = `☆ ${repo.stargazers_count} stars`;
+        const forks = document.createElement("span");
+        forks.textContent = `⑂ ${repo.forks_count} forks`;
+        meta.append(stars, forks);
+
+        const open = document.createElement("button");
+        open.className = "btn repo-open";
+        open.textContent = "Browse files →";
+        open.addEventListener("click", () => openRepository(repo));
+
+        card.append(title, description, meta, open);
+        grid.append(card);
+      });
+    }
+
+    async function openRepository(repo) {
+      state.repo = repo;
+      state.path = "";
+      $("explorer").classList.remove("hidden");
+      $("codePanel").classList.add("hidden");
+      $("explorerRepoName").textContent = `${repo.owner.login} / ${repo.name}`;
+      $("repoGithubLink").href = repo.html_url;
+      $("repoDescription").textContent = repo.description || "No description provided.";
+      $("fileList").innerHTML = '<div class="empty">Loading repository contents...</div>';
+      renderBreadcrumbs();
+      await loadDirectory("");
+      $("explorer").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function renderBreadcrumbs() {
+      const container = $("breadcrumbs");
+      container.replaceChildren();
+
+      const parts = state.path ? state.path.split("/") : [];
+      const root = document.createElement("button");
+      root.textContent = state.repo.name;
+      root.className = parts.length ? "" : "current";
+      root.addEventListener("click", () => navigateTo(""));
+      container.append(root);
+
+      let accumulated = "";
+      parts.forEach((part, index) => {
+        const separator = document.createElement("span");
+        separator.textContent = "/";
+        container.append(separator);
+
+        accumulated = accumulated ? `${accumulated}/${part}` : part;
+        const target = accumulated;
+        const crumb = document.createElement("button");
+        crumb.textContent = part;
+        crumb.className = index === parts.length - 1 ? "current" : "";
+        crumb.addEventListener("click", () => navigateTo(target));
+        container.append(crumb);
+      });
+    }
+
+    async function navigateTo(path) {
+      state.path = path;
+      $("codePanel").classList.add("hidden");
+      renderBreadcrumbs();
+      await loadDirectory(path);
+    }
+
+    async function loadDirectory(path) {
+      const list = $("fileList");
+      list.innerHTML = '<div class="empty">Loading files...</div>';
+
+      try {
+        const branch = encodeURIComponent(state.repo.default_branch || "main");
+        const encodedPath = path ? "/" + path.split("/").map(encodeURIComponent).join("/") : "";
+        const contents = await apiRequest(
+          `${API}/repos/${encodeURIComponent(state.repo.owner.login)}/${encodeURIComponent(state.repo.name)}/contents${encodedPath}?ref=${branch}`
+        );
+
+        if (!Array.isArray(contents)) {
+          list.innerHTML = '<div class="empty">This path is a file, not a folder.</div>';
+          return;
+        }
+
+        contents.sort((a, b) => {
+          if (a.type !== b.type) return a.type === "dir" ? -1 : 1;
+          return a.name.localeCompare(b.name);
+        });
+
+        list.replaceChildren();
+        if (!contents.length) {
+          list.innerHTML = '<div class="empty">This folder is empty.</div>';
+          return;
+        }
+
+        contents.forEach(item => {
+          const row = document.createElement("div");
+          row.className = "file-row";
+
+          const icon = document.createElement("span");
+          icon.className = "file-icon";
+          icon.textContent = item.type === "dir" ? "📁" : getFileIcon(item.name);
+
+          const name = document.createElement("button");
+          name.className = "file-name";
+          name.textContent = item.name;
+          name.addEventListener("click", () => {
+            if (item.type === "dir") {
+              navigateTo(item.path);
+            } else if (item.type === "file") {
+              openFile(item);
+            } else {
+              showStatus("This item type cannot be previewed.", true);
+            }
+          });
+
+          const info = document.createElement("span");
+          info.className = "file-info";
+          info.textContent = item.type === "dir" ? "Folder" : formatBytes(item.size);
+
+          row.append(icon, name, info);
+          list.append(row);
+        });
+      } catch (error) {
+        list.innerHTML = "";
+        const message = document.createElement("div");
+        message.className = "empty error";
+        message.textContent = error.message;
+        list.append(message);
+      }
+    }
+
+    function getFileIcon(name) {
+      const extension = name.split(".").pop().toLowerCase();
+      const icons = {
+        html: "🌐", htm: "🌐", css: "🎨", js: "🟨", jsx: "⚛️",
+        ts: "🔷", tsx: "⚛️", py: "🐍", json: "📋", md: "📝",
+        txt: "📄", java: "☕", c: "📄", cpp: "📄", h: "📄",
+        ipynb: "📓", png: "🖼️", jpg: "🖼️", jpeg: "🖼️",
+        svg: "🖼️", pdf: "📕", yml: "⚙️", yaml: "⚙️"
+      };
+      return icons[extension] || "📄";
+    }
+
+    function formatBytes(bytes) {
+      if (bytes == null) return "";
+      if (bytes < 1024) return `${bytes} B`;
+      if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+      return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+    }
+
+    function languageClass(filename) {
+      const ext = filename.split(".").pop().toLowerCase();
+      const map = {
+        html: "html", htm: "html", css: "css", js: "javascript",
+        jsx: "jsx", ts: "typescript", tsx: "tsx", py: "python",
+        json: "json", md: "markdown", java: "java", c: "c",
+        cpp: "cpp", cs: "csharp", php: "php", rb: "ruby",
+        go: "go", rs: "rust", sh: "bash", yml: "yaml",
+        yaml: "yaml", xml: "xml", sql: "sql"
+      };
+      return map[ext] || "plaintext";
+    }
+
+    async function openFile(file) {
+      $("codePanel").classList.remove("hidden");
+      $("codePath").textContent = file.path;
+      $("codeMeta").textContent = `Loading file · ${formatBytes(file.size)}`;
+      $("codeContent").textContent = "Loading source code...";
+      $("codeContent").className = "language-plaintext";
+      state.currentFileUrl = file.html_url;
+      state.currentFileName = file.name;
+      $("codePanel").scrollIntoView({ behavior: "smooth", block: "start" });
+
+      try {
+        let content;
+
+        // The Contents API returns Base64 content for files within its size limit.
+        if (file.size <= 1024 * 1024) {
+          const branch = encodeURIComponent(state.repo.default_branch || "main");
+          const path = file.path.split("/").map(encodeURIComponent).join("/");
+          const data = await apiRequest(
+            `${API}/repos/${encodeURIComponent(state.repo.owner.login)}/${encodeURIComponent(state.repo.name)}/contents/${path}?ref=${branch}`
+          );
+
+          if (data.encoding === "base64" && data.content) {
+            const binary = atob(data.content.replace(/\s/g, ""));
+            const bytes = Uint8Array.from(binary, char => char.charCodeAt(0));
+            content = new TextDecoder("utf-8").decode(bytes);
+          } else {
+            throw new Error("GitHub did not return a previewable text file.");
+          }
+        } else {
+          // For larger files, try the raw file URL.
+          const rawUrl = `https://raw.githubusercontent.com/${encodeURIComponent(state.repo.owner.login)}/${encodeURIComponent(state.repo.name)}/${encodeURIComponent(state.repo.default_branch || "main")}/${file.path.split("/").map(encodeURIComponent).join("/")}`;
+          const response = await fetch(rawUrl);
+          if (!response.ok) throw new Error("This file is too large or cannot be previewed.");
+          content = await response.text();
+        }
+
+        const code = $("codeContent");
+        code.textContent = content;
+        code.className = `language-${languageClass(file.name)}`;
+        if (window.hljs) hljs.highlightElement(code);
+        $("codeMeta").textContent = `${formatBytes(file.size)} · ${content.split("\n").length} lines`;
+        $("downloadButton").onclick = () => {
+          const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement("a");
+          link.href = url;
+          link.download = file.name;
+          link.click();
+          URL.revokeObjectURL(url);
+        };
+      } catch (error) {
+        $("codeContent").textContent = error.message;
+        $("codeMeta").textContent = "Unable to preview this file";
+      }
+    }
+
+    $("searchForm").addEventListener("submit", event => {
+      event.preventDefault();
+      const username = $("usernameInput").value.trim().replace(/^@/, "");
+      if (username) loadUser(username);
+    });
+
+    $("homeLink").addEventListener("click", event => {
+      event.preventDefault();
+      state.user = null;
+      state.repos = [];
+      state.repo = null;
+      $("profileSection").classList.add("hidden");
+      $("explorer").classList.add("hidden");
+      $("codePanel").classList.add("hidden");
+      $("welcome").classList.remove("hidden");
+      hideStatus();
+      $("usernameInput").focus();
+    });
+
+    // Load the requested example profile on first visit.
+    $("usernameInput").value = "krishsagar108";
+    loadUser("krishsagar108");
+  </script>
+</body>
+</html>

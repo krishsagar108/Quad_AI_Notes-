@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+
+    </div>
+    <script>
+        links = ["https://jsonplaceholder.typicode.com/users/1","https://jsonplaceholder.typicode.com/posts?userId=1"]
+
+
+        function create_card(result){
+            let card = document.createElement("div")
+            // card.textContent = `${result}`
+            card.innerText = `${result.address}`
+            cont.appendChild(card)
+
+        }
+        let cont = document.getElementsByClassName("container")[0]
+
+        async function get_data(){
+            const response = await fetch(links[0])
+            const result = await response.json();
+            console.log(`Username: ${result.username}`);
+            console.log(`Email: ${result.email}`);
+            console.log(`Address: ${result.address.city}`);
+            // console.log(result.email);
+            // console.log(result.address.city);
+            create_card(result)
+            
+            return result;
+        }
+        get_data();
+    </script>
+</body>
+</html>

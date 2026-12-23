@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 4fr;
+            grid-template-rows: 1fr 5fr 2fr;
+            height: 98vh;
+
+        }
+
+        .nav {
+            border: 1px solid black;
+            grid-column-start: 1;
+            grid-column-end: -1;
+            display: grid;
+            grid-template-columns: 1fr 4fr;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .side {
+            border: 1px solid black;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+        .main {
+            border: 1px solid black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+
+        }
+
+        .footer {
+            border: 1px solid black;
+            grid-column-start: -3;
+            grid-column-end: -1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+
+        }
+
+        .logo {
+            margin-left: 140px;
+            height: 70px;
+            width: 70px;
+            border: 1px dotted black;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .link {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+            font-weight: bolder;
+            font-size: larger;
+        }
+
+        .box {
+            height: 250px;
+            width: 350px;
+            border: 1px solid black;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button {
+            height: 50px;
+            width: 90px;
+            font-weight: bold;
+            font-size: large;
+            border-radius: 7px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- parent -->
+    <div class="container">
+        <!-- navbar -->
+        <div class="nav">
+            <!-- logo -->
+            <div class="logo">
+                <a href="#">Logo</a>
+            </div>
+            <!-- link -->
+            <div class="link">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+                <a href="#">Login</a>
+                <a href="#">Login</a>
+                <a href="#">Login</a>
+            </div>
+        </div>
+        <!-- sidebar -->
+        <div class="side">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Login</a>
+            <a href="#">Login</a>
+            <a href="#">Login</a>
+        </div>
+        <!-- main -->
+        <div class="main">
+            <div class="box">JokeCenter</div>
+            <div class="btn">
+                <button>Next</button>
+            </div>
+
+        </div>
+        <!-- footer -->
+        <div class="footer">
+
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Login</a>
+            <a href="#">Login</a>
+            <a href="#">Login</a>
+            <a href="#">Login</a>
+            <a href="#">Login</a>
+        </div>
+
+
+
+    </div>
+
+    <script>
+
+
+    </script>
+</body>
+
+</html>

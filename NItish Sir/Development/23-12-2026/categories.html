@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catogeries as Buttons</title>
+    <link href="https://c.webfontfree.com/css/BalaramBold.css" rel="stylesheet" type="text/css">
+    <style>
+* {
+    box-sizing: border-box; /* Prevents padding from causing horizontal overflow */
+}
+
+body{
+    background-color: grey;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 buttons per row on desktop */
+    gap: 10px;
+    width: 100%;
+    padding: 10px;
+}
+
+.container button {
+    background-color: aqua;
+    height: 10vh;
+    width: 100%; /* Changed from 100vw so it fits inside its grid column */
+    padding: 5px 10px;
+    transition: transform 0.2s ease, background-color 0.2s ease; /* Moved here so hover-out is also smooth */
+    font-family: 'Balaram';;
+    border: none;
+    border-radius: 30px;
+}
+ 
+
+.container button:hover {
+    background-color: #0056b3;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.05); /* 1.2 can overlap neighboring grid buttons */
+}
+/* Tablets (<= 768px): 2 buttons per row */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Mobile (<= 480px): 1 button per row */
+@media (max-width: 480px) {
+    .container {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media (max-width: 240px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container"></div>
+    <script>
+
+        function create_btn(inner_content="hello"){
+            const btn = document.createElement("button")
+            let cont = document.getElementsByClassName('container')[0]
+            btn.textContent = `${inner_content}`;
+            cont.appendChild(btn);
+
+        }
+
+        async function get_categories(){
+        const response = await fetch('https://fakestoreapi.com/products/categories')
+        const result = await response.json();
+
+        for (let index = 0; index < result.length; index++) {
+            create_btn((result[index]).toUpperCase());
+            
+        }
+        return result;
+        }
+
+    get_categories()
+
+    </script>
+</body>
+</html>
