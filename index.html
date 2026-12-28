@@ -1,0 +1,681 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Resource Hub</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f5f6f8;
+    color: #20242b;
+}
+
+header {
+    background: #172b24;
+    color: white;
+    padding: 30px 7%;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #bdcfc4;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.search {
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    width: min(320px, 100%);
+    font-size: 14px;
+    outline: none;
+}
+
+.search:focus {
+    border-color: #38654b;
+}
+
+.breadcrumb {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+    color: #69717d;
+    font-size: 14px;
+}
+
+.breadcrumb button {
+    border: none;
+    background: none;
+    color: #38654b;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.breadcrumb button:hover {
+    text-decoration: underline;
+}
+
+.stats {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    background: white;
+    padding: 13px 20px;
+    border-radius: 10px;
+    border: 1px solid #e8e9ec;
+    font-size: 14px;
+}
+
+.stat strong {
+    color: #38654b;
+    margin-right: 5px;
+}
+
+h2 {
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border: 1px solid #e8e9ec;
+    border-radius: 12px;
+    transition: 0.2s;
+    min-width: 0;
+}
+
+.folder {
+    cursor: pointer;
+}
+
+.card:hover {
+    border-color: #9ab6a3;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px #0000000a;
+}
+
+.file-icon {
+    font-size: 32px;
+    margin-bottom: 13px;
+}
+
+.card h3 {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+    margin-bottom: 7px;
+}
+
+.card p {
+    color: #8a9099;
+    font-size: 12px;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.actions a, .actions button {
+    text-decoration: none;
+    font-size: 12px;
+    padding: 7px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.open {
+    background: #e9f1eb;
+    color: #28543b;
+}
+
+.preview {
+    background: #f0f1f4;
+    color: #424956;
+}
+
+#status {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.empty {
+    color: #888;
+    padding: 35px 0;
+}
+
+#modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #0009;
+    z-index: 10;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-box {
+    background: white;
+    width: min(850px, 100%);
+    max-height: 85vh;
+    overflow: auto;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.modal-header button {
+    border: none;
+    background: #eee;
+    padding: 8px 13px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#fileContent {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    background: #f5f6f8;
+    padding: 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-x: auto;
+}
+
+#fileContent img {
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #9298a0;
+    font-size: 12px;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 25px 20px;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📚 My Resource Hub</h1>
+    <p>Your personal collection of notes, assignments, projects and resources.</p>
+</header>
+
+<main class="container">
+
+    <div class="topbar">
+        <div>
+            <h2>My Files & Folders</h2>
+            <p style="color:#888;font-size:13px">
+                Browse your entire repository.
+            </p>
+        </div>
+
+        <input
+            type="text"
+            id="search"
+            class="search"
+            placeholder="🔍 Search files and folders..."
+        >
+    </div>
+
+    <div class="breadcrumb" id="breadcrumb"></div>
+
+    <div class="stats">
+        <div class="stat">
+            <strong id="folderCount">0</strong> Folders
+        </div>
+
+        <div class="stat">
+            <strong id="fileCount">0</strong> Files
+        </div>
+    </div>
+
+    <p id="status">Loading your repository...</p>
+
+    <section>
+        <div class="grid" id="fileGrid"></div>
+    </section>
+
+</main>
+
+<div id="modal">
+    <div class="modal-box">
+        <div class="modal-header">
+            <h3 id="modalTitle">File Preview</h3>
+            <button onclick="closeModal()">Close ✕</button>
+        </div>
+
+        <div id="fileContent"></div>
+    </div>
+</div>
+
+<footer>
+    Personal Resource Hub · Powered by GitHub
+</footer>
+
+<script>
+
+// ======================================
+// 1. REPOSITORY CONFIGURATION
+// ======================================
+
+const OWNER = "krishsagar108";
+const REPO = "Quad_AI_Notes-";
+const BRANCH = "main";
+
+const API_BASE =
+    `https://api.github.com/repos/${OWNER}/${REPO}/contents`;
+
+const PAGES_BASE =
+    `https://${OWNER}.github.io/${REPO}/`;
+
+let currentPath = "";
+let allItems = [];
+
+// ======================================
+// 2. HELPER FUNCTIONS
+// ======================================
+
+function encodePath(path) {
+    return path.split("/")
+        .map(part => encodeURIComponent(part))
+        .join("/");
+}
+
+function getExtension(name) {
+    return name.includes(".")
+        ? name.split(".").pop().toLowerCase()
+        : "";
+}
+
+function getIcon(item) {
+
+    if (item.type === "dir") return "📁";
+
+    const ext = getExtension(item.name);
+
+    const icons = {
+        html: "🌐",
+        css: "🎨",
+        js: "⚡",
+        py: "🐍",
+        ipynb: "📓",
+        txt: "📄",
+        md: "📝",
+        pdf: "📕",
+        jpg: "🖼️",
+        jpeg: "🖼️",
+        png: "🖼️",
+        svg: "🖼️",
+        webp: "🖼️",
+        json: "📋",
+        csv: "📊",
+        mp4: "🎬",
+        zip: "📦"
+    };
+
+    return icons[ext] || "📄";
+}
+
+function getFileUrl(item) {
+    return item.download_url;
+}
+
+function getOpenUrl(item) {
+
+    if (getExtension(item.name) === "html") {
+        return PAGES_BASE +
+            item.path.split("/")
+                .map(part => encodeURIComponent(part))
+                .join("/");
+    }
+
+    return `https://github.com/${OWNER}/${REPO}/blob/${BRANCH}/${encodePath(item.path)}`;
+}
+
+function isPreviewable(item) {
+    const ext = getExtension(item.name);
+
+    return [
+        "txt", "md", "html", "css",
+        "js", "py", "json", "csv",
+        "xml", "yml", "yaml"
+    ].includes(ext);
+}
+
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[char]);
+}
+
+// ======================================
+// 3. FETCH FILES FROM GITHUB
+// ======================================
+
+async function loadFiles(path = "") {
+
+    currentPath = path;
+
+    const grid = document.getElementById("fileGrid");
+    const status = document.getElementById("status");
+
+    grid.innerHTML = "";
+    status.textContent = "Loading...";
+
+    try {
+
+        const url = path
+            ? `${API_BASE}/${encodePath(path)}?ref=${encodeURIComponent(BRANCH)}`
+            : `${API_BASE}?ref=${encodeURIComponent(BRANCH)}`;
+
+        const response = await fetch(url);
+
+        if (!response.ok) {
+            throw new Error(
+                response.status === 404
+                    ? "Repository or folder not found. Check your configuration."
+                    : `GitHub API error: ${response.status}`
+            );
+        }
+
+        const data = await response.json();
+
+        allItems = Array.isArray(data) ? data : [data];
+
+        allItems.sort((a, b) => {
+
+            if (a.type === "dir" && b.type !== "dir") return -1;
+            if (a.type !== "dir" && b.type === "dir") return 1;
+
+            return a.name.localeCompare(b.name);
+        });
+
+        renderFiles(allItems);
+        renderBreadcrumb();
+
+        const folders = allItems.filter(x => x.type === "dir").length;
+        const files = allItems.filter(x => x.type === "file").length;
+
+        document.getElementById("folderCount").textContent = folders;
+        document.getElementById("fileCount").textContent = files;
+
+        status.textContent = `${allItems.length} items found`;
+
+    } catch (error) {
+
+        status.textContent = error.message;
+        console.error(error);
+
+    }
+}
+
+// ======================================
+// 4. DISPLAY FILES AND FOLDERS
+// ======================================
+
+function renderFiles(items) {
+
+    const grid = document.getElementById("fileGrid");
+
+    grid.innerHTML = "";
+
+    if (items.length === 0) {
+        grid.innerHTML = '<p class="empty">No files found.</p>';
+        return;
+    }
+
+    items.forEach(item => {
+
+        const isFolder = item.type === "dir";
+
+        const card = document.createElement("div");
+
+        card.className = "card " + (isFolder ? "folder" : "");
+
+        const icon = getIcon(item);
+
+        const previewButton =
+            !isFolder && (isPreviewable(item) ||
+            ["png", "jpg", "jpeg", "webp", "svg"].includes(getExtension(item.name)))
+            ? `<button class="preview" data-preview="${escapeHTML(item.path)}">Preview</button>`
+            : "";
+
+        const openButton = isFolder
+            ? ""
+            : `<a class="open" href="${escapeHTML(getOpenUrl(item))}" target="_blank" rel="noopener">Open ↗</a>`;
+
+        const downloadButton = !isFolder && item.download_url
+            ? `<a class="preview" href="${escapeHTML(item.download_url)}" target="_blank" rel="noopener">Raw ↗</a>`
+            : "";
+
+        card.innerHTML = `
+            <div class="file-icon">${icon}</div>
+            <h3>${escapeHTML(item.name)}</h3>
+            <p>${isFolder ? "Folder" : getExtension(item.name).toUpperCase() + " File"}</p>
+
+            <div class="actions">
+                ${openButton}
+                ${previewButton}
+                ${downloadButton}
+            </div>
+        `;
+
+        if (isFolder) {
+            card.addEventListener("click", () => {
+                loadFiles(item.path);
+            });
+        }
+
+        grid.appendChild(card);
+    });
+
+}
+
+// ======================================
+// 5. BREADCRUMB NAVIGATION
+// ======================================
+
+function renderBreadcrumb() {
+
+    const breadcrumb = document.getElementById("breadcrumb");
+
+    breadcrumb.innerHTML = "";
+
+    const parts = currentPath ? currentPath.split("/") : [];
+
+    const rootButton = document.createElement("button");
+
+    rootButton.textContent = "Home";
+    rootButton.onclick = () => loadFiles("");
+
+    breadcrumb.appendChild(rootButton);
+
+    let path = "";
+
+    parts.forEach((part, index) => {
+
+        const separator = document.createElement("span");
+        separator.textContent = "/";
+        breadcrumb.appendChild(separator);
+
+        path += (path ? "/" : "") + part;
+
+        const button = document.createElement("button");
+
+        button.textContent = part;
+
+        const targetPath = path;
+
+        button.onclick = () => loadFiles(targetPath);
+
+        breadcrumb.appendChild(button);
+    });
+
+}
+
+// ======================================
+// 6. SEARCH
+// ======================================
+
+document.getElementById("search").addEventListener("input", function() {
+
+    const query = this.value.toLowerCase();
+
+    const filtered = allItems.filter(item =>
+        item.name.toLowerCase().includes(query)
+    );
+
+    renderFiles(filtered);
+
+});
+
+// ======================================
+// 7. FILE PREVIEW
+// ======================================
+
+async function previewFile(path) {
+
+    const item = allItems.find(x => x.path === path);
+
+    if (!item) return;
+
+    const ext = getExtension(item.name);
+
+    const modal = document.getElementById("modal");
+    const content = document.getElementById("fileContent");
+
+    document.getElementById("modalTitle").textContent = item.name;
+
+    content.textContent = "Loading preview...";
+
+    modal.style.display = "flex";
+
+    try {
+
+        if (["png", "jpg", "jpeg", "webp", "svg"].includes(ext)) {
+
+            content.innerHTML = "";
+
+            const img = document.createElement("img");
+            img.src = item.download_url;
+            img.alt = item.name;
+
+            content.appendChild(img);
+
+            return;
+        }
+
+        const response = await fetch(item.download_url);
+
+        if (!response.ok) {
+            throw new Error("Unable to load this file.");
+        }
+
+        const text = await response.text();
+
+        content.textContent = text;
+
+    } catch (error) {
+
+        content.textContent = error.message;
+
+    }
+
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
+}
+
+document.getElementById("fileGrid").addEventListener("click", function(event) {
+
+    const button = event.target.closest("[data-preview]");
+
+    if (!button) return;
+
+    event.stopPropagation();
+
+    previewFile(button.dataset.preview);
+
+});
+
+// ======================================
+// 8. START APPLICATION
+// ======================================
+
+loadFiles();
+
+</script>
+
+</body>
+</html>
