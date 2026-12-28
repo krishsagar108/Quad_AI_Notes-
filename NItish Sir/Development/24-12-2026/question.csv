@@ -1,0 +1,251 @@
+Question,Option 1,Option 2,Option 3,Option 4
+"If A = {2, 4, 6, 8} and B = {6, 8, 10}, then A ? B is:","{6, 8}","{2, 4}","{2, 4, 10}","{2, 4, 6, 8, 10}"
+"If P = {a, b, c, d} and Q = {c, d, e}, then the difference P ? Q is:","{a, b, e}","{a, b}","{c, d}",{e}
+"If A = {1, 2, 3, 4} and B = {3, 4, 5, 6}, the symmetric difference A ? B is:","{1, 2, 5, 6}","{1, 2}","{3, 4}","{1, 2, 3, 4, 5, 6}"
+"In a survey of 60 coders, 35 use Windows, 30 use Linux and 12 use both. How many use neither system?",17,12,7,5
+"Of 80 gym members, 45 do yoga, 38 do cardio, and every member does at least one of them. How many do both?",42,3,35,7
+"In a group of 100 people, 50 read newspaper A, 40 read B, 30 read C, 15 read A and B, 10 read B and C, 12 read A and C, and 5 read all three. How many read at least one newspaper?",83,93,88,120
+"In a class of 50 students, 28 play cricket, 22 play football and 9 play both. How many play exactly one of the two games?",23,41,9,32
+The number of subsets of a set with 6 elements is:,64,36,12,32
+A set has 31 non-empty subsets. How many elements does the set have?,4,5,6,31
+"The number of proper subsets of the set {p, q, r, s, t} is:",31,5,30,32
+"If n(A) = 4 and n(B) = 5, the number of ordered pairs in A × B is:",25,16,9,20
+"If n(A × B) = 42 and n(A) = 6, then the number of elements in B is:",48,36,7,8
+The number of relations that can be defined from a set with 2 elements to a set with 4 elements is:,8,16,64,256
+The number of reflexive relations that can be defined on a set with 3 elements is:,27,8,64,512
+The number of functions from a set with 4 elements to a set with 3 elements is:,81,12,64,7
+The number of one-one (injective) functions from a set with 3 elements to a set with 5 elements is:,10,60,15,125
+The number of onto (surjective) functions from a set with 4 elements to a set with 2 elements is:,8,16,14,12
+The number of bijections from a set with 5 elements to itself is:,120,10,3125,25
+How many injective functions exist from a set with 5 elements to a set with 3 elements?,60,0,243,125
+The function f: R ? R defined by f(x) = |x| is:,Bijective,Surjective but not injective,Injective but not surjective,Neither injective nor surjective
+"The function f: N ? N defined by f(n) = n + 1, where N = {1, 2, 3, …}, is:",Surjective but not injective,Neither injective nor surjective,Injective but not surjective,Bijective
+The function f: R ? R defined by f(x) = x³ is:,Neither injective nor surjective,Injective but not surjective,Surjective but not injective,Bijective
+The relation 'is less than' (<) on the set of real numbers is:,Transitive but neither reflexive nor symmetric,Symmetric but not transitive,An equivalence relation,Reflexive and transitive but not symmetric
+"The relation R = {(1,1), (2,2), (3,3), (1,2), (2,3)} on the set {1, 2, 3} is:",An equivalence relation,Reflexive but neither symmetric nor transitive,Symmetric but not reflexive,Reflexive and transitive but not symmetric
+"On the set of all people, the relation 'was born in the same month as' is:",Transitive but not reflexive,An equivalence relation,Reflexive but not symmetric,Symmetric but not transitive
+"By De Morgan's law, (A ? B)' is equal to:",A ? B',A ? B,A' ? B',A' ? B'
+Two sets that have no element in common are called:,Equivalent sets,Equal sets,Disjoint sets,Universal sets
+"If f(x) = 3x ? 4, then f?¹(11) is:",5,29,15,7
+Which of the following sentences is a proposition?,How far is the station?,Please submit the assignment.,y ? 4 = 9,The sum of 3 and 5 is 10.
+The truth table of a compound statement with 5 distinct propositional variables has how many rows?,32,25,10,16
+"If p is false and q is true, which of these statements is true?",p ? ¬q,p ? q,p ? q,¬q
+The disjunction p ? q is false only when:,p is false and q is true,Both p and q are false,Both p and q are true,p is true and q is false
+The biconditional p ? q is true when:,p and q have opposite truth values,p and q have the same truth value,Only q is true,Only p is true
+"If p is false, then the conditional p ? q is:",True only when q is false,True only when q is true,"True, whatever the value of q","False, whatever the value of q"
+"The converse of 'If a number is divisible by 6, then it is divisible by 3' is:","If a number is divisible by 3, then it is divisible by 6","If a number is not divisible by 6, then it is not divisible by 3",A number is divisible by 6 and not divisible by 3,"If a number is not divisible by 3, then it is not divisible by 6"
+"The inverse of 'If the server is down, then the site is offline' is:","If the site is not offline, then the server is not down","If the site is offline, then the server is down",The server is down and the site is not offline,"If the server is not down, then the site is not offline"
+"The contrapositive of 'If you study, then you pass' is:","If you do not study, then you do not pass","If you do not pass, then you did not study","If you pass, then you studied",You study and you do not pass
+The negation of 'Some laptops in the lab are faulty' is:,All laptops in the lab are faulty,Not all laptops in the lab are faulty,Some laptops in the lab are not faulty,No laptop in the lab is faulty
+"By De Morgan's law, ¬(p ? q) is logically equivalent to:",p ? q,¬p ? q,¬p ? ¬q,¬p ? ¬q
+The negation of the conditional p ? q is logically equivalent to:,p ? ¬q,¬p ? ¬q,¬p ? q,q ? p
+"The negation of 'If it is a holiday, then the office is closed' is:","If the office is closed, then it is a holiday","If it is not a holiday, then the office is not closed",It is not a holiday and the office is closed,It is a holiday and the office is not closed
+The compound statement p ? ¬p is a:,Contradiction,Tautology,Contingency,Conditional
+Which of the following is a contingency?,p ? ¬p,p ? q,p ? ¬p,(p ? q) ? p
+Which of these compound statements is true for every combination of truth values of p and q?,(p ? q) ? p,p ? (p ? ¬p),(p ? q) ? p,p ? (p ? q)
+"For how many of the 8 truth-value combinations of p, q and r is (p ? q) ? r true?",5,6,4,3
+For how many of the 4 truth-value combinations of p and q is (p ? q) ? (q ? p) true?,3,2,1,4
+A login succeeds only if the password is correct (p) AND the OTP is valid (q). Which expression describes a failed login?,p ? q,¬p ? ¬q,¬p ? ¬q,p ? ¬q
+"A door opens if a card is valid (p) or a PIN is correct (q), and the alarm is off (r): (p ? q) ? r. If p is false, q is true and r is false, the door:","Stays closed, because r is false","Stays closed, because p is false","Opens, because q is true","Opens, because p ? q is true"
+"The exclusive OR, p ? q, is true when:",Both p and q are true,Both p and q are false,At least one of p and q is true,Exactly one of p and q is true
+"From 'If the file is corrupt, the program stops' and 'The file is corrupt', we conclude 'The program stops'. This rule of inference is:",Disjunctive syllogism,Modus tollens,Modus ponens,Hypothetical syllogism
+"Given p ? q and ¬q, the valid conclusion is:",¬p,p ? q,p,q
+"If p ? q is known to be true and q is also true, then the truth value of p:",Must be true,Cannot be determined,Must be false,Must be the same as ¬q
+Data taken by a researcher from published census reports is called:,Primary data,Secondary data,Raw data,Experimental data
+The number of defective bulbs in a carton is an example of:,Nominal data,Ordinal data,Continuous data,Discrete data
+The time taken by a runner to finish a race is an example of:,Continuous data,Discrete data,Nominal data,Ordinal data
+"Blood group (A, B, AB, O) is measured on which scale?",Ordinal,Ratio,Nominal,Interval
+"Clothing sizes recorded as S, M, L and XL are measured on which scale?",Interval,Ordinal,Nominal,Ratio
+Calendar years such as 1947 and 2024 are measured on which scale?,Ordinal,Nominal,Ratio,Interval
+Which of these variables has a true zero and is therefore on a ratio scale?,PIN code of a city,Temperature in °C,Monthly electricity bill in rupees,Position in a race
+A temperature of 40 °C cannot be called 'twice as hot' as 20 °C because the Celsius scale:,Has no true zero,Is a nominal scale,Has unequal intervals,Has no order
+Which arithmetic statement is meaningful for ratio data but NOT for interval data?,One value is three times another,Two values differ by 10 units,One value is greater than another,Two values are equal
+A dataset stores employee ID numbers such as 1045 and 2310. Their average is meaningless because the IDs are:,Interval measurements,Nominal labels,Continuous values,Ratio measurements
+Collecting information from every unit of the population is called a:,Case study,Pilot study,Census,Sample survey
+The average height calculated from a sample of 200 students of a university is called a:,Population,Parameter,Census,Statistic
+"A factory wants the average life of all its bulbs, so it tests 150 of them. The population is:",All bulbs made by the factory,The average life of the 150 bulbs,The 150 bulbs tested,The bulbs that failed the test
+Every member of the population has an equal chance of being selected in:,Convenience sampling,Snowball sampling,Quota sampling,Simple random sampling
+"A college is divided into first, second, third and fourth years, and students are chosen at random from each year. This is:",Systematic sampling,Stratified sampling,Convenience sampling,Cluster sampling
+An inspector picks a random starting item and then checks every 20th item on a production line. This is:,Cluster sampling,Quota sampling,Systematic sampling,Stratified sampling
+A state has 400 schools. A team randomly picks 10 schools and tests every student in them. This is:,Simple random sampling of students,Stratified sampling,Systematic sampling,Cluster sampling
+A stratified sample of 60 is drawn in proportion from 500 boys and 700 girls. How many girls are selected?,35,42,30,25
+"A systematic sample of 50 is needed from a list of 1,000 customers. The sampling interval is:",5,20,50,25
+A fitness app asks only its daily active users whether the app is useful. The main problem is:,Too many questions,Use of primary data,Selection bias in the sample,Use of quantitative data
+A model predicting rainfall for all of India is trained only on data from Kerala. The most likely result is:,"No effect, because rainfall is continuous","Good predictions everywhere, because the data is primary",Poor predictions only in Kerala,"Poor predictions for other states, because the data is unrepresentative"
+"Colours are encoded as Red = 1, Green = 2, Blue = 3 for a linear model. The better approach is:","One-hot encoding, because colour is nominal","Keeping the codes, because colour is ordinal",Multiplying the codes by 10,Taking the mean of the codes
+Which pair of variable and data type is correctly matched?,Weight of a parcel – Discrete,Brand of phone – Ordinal,Number of children in a family – Discrete,Number of app downloads – Continuous
+"In a pain survey, 0 means 'no pain', 1 'mild', 2 'moderate' and 3 'severe'. The gap between 1 and 2 may not equal the gap between 2 and 3, so the data is:",Ratio,Ordinal,Interval,Nominal
+The width of the class interval 25–35 (exclusive type) is:,30,60,5,10
+The class mark (midpoint) of the class 40–50 is:,50,45,40,10
+"For the inclusive classes 1–5, 6–10, 11–15, the class boundaries of 6–10 are:",6.5 – 9.5,6 – 10,5.5 – 10.5,5 – 11
+"Class marks of a distribution are 15, 25, 35 and 45. The class interval with midpoint 25 is:",20–30,15–35,15–25,25–35
+"Classes 0–5, 5–10, 10–15 and 15–20 have frequencies 3, 9, 11 and 7. The 'less than' cumulative frequency of the class 10–15 is:",23,11,30,12
+"Classes 0–10, 10–20, 20–30 and 30–40 have frequencies 6, 10, 9 and 5. The 'more than or equal to 20' cumulative frequency is:",9,16,14,25
+"'Less than' cumulative frequencies for 10, 20, 30 and 40 are 4, 11, 21 and 25. The frequency of the class 20–30 is:",11,10,21,4
+"In a frequency table with a total of 80, a class has frequency 12. Its relative frequency is:",0.67,0.12,0.68,0.15
+"In a class of 50 observations, the relative frequency of an interval is 0.24. Its frequency is:",10,12,26,24
+"In a pie chart, a sector of 72° represents what percentage of the total?",20%,25%,36%,72%
+"In a pie chart, a category that is 15% of the total has a sector angle of:",15°,45°,60°,54°
+"A family spends ?40,000 a month. In a pie chart of its expenses, the rent sector is 108°. The rent is:","?10,000","?14,400","?12,000","?10,800"
+"In a pie chart of 180 students, 45 chose Python. The angle of the Python sector is:",60°,25°,45°,90°
+A histogram with unequal classes has a class 20–40 with frequency 30. The frequency density of this class is:,0.67,1.5,15,30
+"In a histogram with unequal widths, class 0–10 has frequency 20 and class 10–30 has frequency 30. Which bar is taller?","The bar for 10–30, since its frequency is higher","The bar for 10–30, since it is wider","The bar for 0–10, since its density is 2 against 1.5","Both are equal, since the areas are equal"
+"In a stem-and-leaf plot where the stem represents tens, 'Stem 6, Leaf 3' stands for:",63,9,6.3,36
+"A stem-and-leaf plot shows: 1 | 2 5 8, 2 | 0 4 and 3 | 1 6 (stem = tens). The median of the data is:",22,24,20,18
+"A stem-and-leaf plot shows: 4 | 1 7, 5 | 2 2 9 and 6 | 0 5 (stem = tens). The range of the data is:",24,19,26,65
+One advantage of a stem-and-leaf plot over a histogram is that it:,Needs no numerical data,Shows only the averages,Always has equal bar heights,Keeps the original data values
+Which graph is used to locate the median graphically?,Scatter plot,Ogive,Pie chart,Histogram
+Which graph is used to locate the mode of a grouped distribution?,Line chart,Ogive,Histogram,Pie chart
+Which chart is best for comparing the number of students enrolled in five different courses?,Bar chart,Ogive,Scatter plot,Histogram
+"An analyst wants to see how the ages of 5,000 customers are spread across age intervals. The best chart is a:",Line chart,Histogram,Scatter plot,Pie chart
+A box plot displays which of the following?,"Mean, variance and mode",Only the mean and the range,Frequencies of each class,"Minimum, Q1, median, Q3 and maximum"
+"The marks of 16 students are: 8, 14, 21, 27, 11, 19, 25, 3, 16, 29, 12, 18, 6, 23, 15, 20. Using exclusive classes 0–10, 10–20 and 20–30, the frequency of 10–20 is:",3,6,8,7
+"A dataset has 64 observations. By Sturges' rule, k = 1 + 3.322 log?? n, the suggested number of classes is about:",6,7,10,8
+"The arithmetic mean of 6, 9, 15, 18 and 22 is:",15,13,14,12
+"The median of 14, 6, 21, 9, 17, 11 and 25 is:",14,17,9,11
+"The median of 8, 3, 12, 5, 10 and 16 is:",9,10,8.5,8
+"The mode of 7, 3, 9, 7, 5, 9, 7 and 2 is:",5,7,3,9
+"The data set 3, 3, 5, 6, 8, 8 and 9 is:",Unimodal,Without a mode,Trimodal,Bimodal
+"The mean of 6 observations is 12. Five of them are 8, 10, 11, 14 and 16. The sixth observation is:",11,15,13,12
+"The mean of x, x + 2, x + 4, x + 6 and x + 8 is 20. The value of x is:",16,14,20,12
+"The mean of 8 numbers is 25. If each number is multiplied by 4, the new mean is:",29,100,200,25
+"The mean of 12 observations is 35. If 7 is subtracted from each observation, the new mean is:",5,35,28,42
+A variable X has mean 18. The mean of Y = 3X ? 4 is:,54,14,58,50
+Section A has 40 students with mean marks 55 and Section B has 60 students with mean marks 65. The combined mean is:,60,59,61,62
+The combined mean of two groups is 52. Group 1 has 20 items with mean 40 and Group 2 has 30 items. The mean of Group 2 is:,56,60,58,64
+"The mean of 20 observations is 50. One observation, 64, was wrongly recorded as 46. The correct mean is:",51.8,50.45,49.1,50.9
+"The mean of 25 observations is 36. If the observation 60 is removed, the mean of the remaining 24 is:",35,33.6,34,36
+"A student scores 60, 75 and 90 in papers with weights 1, 2 and 2. The weighted mean is:",76,78,75,82.5
+"An index uses quality 8 (weight 5), price 6 (weight 3) and service 9 (weight 2). The weighted mean score is:",7.6,7.2,7.67,8
+The geometric mean of 3 and 27 is:,81,15,9,30
+"The geometric mean of 2, 4 and 8 is:",64,4.67,8,4
+The harmonic mean of 4 and 12 is:,7,3,8,6
+"The harmonic mean of 2, 3 and 6 is:",1,3,3.3,3.67
+A cyclist covers 24 km at 12 km/h and returns the same 24 km at 8 km/h. The average speed for the whole trip is:,8.6 km/h,9.8 km/h,9.6 km/h,10 km/h
+A van travels for 2 hours at 40 km/h and then for 3 hours at 60 km/h. Its average speed is:,52 km/h,50 km/h,48 km/h,54 km/h
+"An investment grows by a factor of 1.2 in year 1 and 1.8 in year 2 (that is, by 20% and 80%). The average yearly growth factor is about:",1.47,2.16,1.50,1.44
+"For two positive numbers, AM = 10 and GM = 8. Their harmonic mean is:",8.9,5,6.4,9
+"For a set of positive observations that are all equal, the relation among AM, GM and HM is:",HM > GM > AM,AM = GM = HM,AM = HM > GM,AM > GM > HM
+"For a moderately skewed distribution, mean = 25 and median = 27. The estimated mode is:",26,23,29,31
+"For a moderately skewed distribution, mean = 30 and mode = 24. The estimated median is:",26,29,27,28
+"For grouped data, the median class is 30–40, N = 60, cumulative frequency before the median class = 22, and frequency of the median class = 16. The median is:",34,35,38,36
+"For the modal class 20–30, f? = 18, f? = 10 and f? = 14 (class width 10). The mode is:",26.67,25,23.33,24.44
+"For the distribution 0–4: 2, 4–8: 5, 8–12: 8, 12–16: 5, the arithmetic mean is:",8,9.6,9.2,10
+"Values 1, 2, 3 and 4 occur with frequencies 4, 3, 2 and 1. The mean is:",1,2,2.5,3
+A shoe shop wants to know which single size to stock the most. The most useful average is the:,Mean,Harmonic mean,Median,Mode
+"A firm pays ?20,000 to each of nine workers and ?3,00,000 to the owner. Which measure best shows a typical salary?","Median, ?20,000","Mean, ?1,60,000","Range, ?2,80,000","Mean, ?48,000"
+The sum of the squared deviations of observations is smallest when the deviations are taken from the:,Mode,Range,Mean,Median
+The mean cannot be calculated exactly from a frequency table if:,The frequencies are all even,The table has an open-ended class,The total frequency is above 100,The class widths are equal
+The mean of 5 numbers is 18 and the mean of the first 3 is 14. The mean of the last 2 numbers is:,22,26,24,20
+"The range of 17, 42, 8, 29 and 35 is:",34,42,18,25
+The largest value of a data set is 90 and the smallest is 30. The coefficient of range is:,0.33,2,60,0.5
+"The population variance of 3, 3, 3 and 3 is:",3,0,9,1
+"The population variance of 1, 3, 5, 7 and 9 is:",10,5,2.83,8
+"The population standard deviation of 4, 8, 8 and 12 is approximately:",2.83,8,3.27,4
+"The population standard deviation of 10, 20, 30, 40 and 50 is approximately:",200,15.81,14.14,12
+"The sample variance (divisor n ? 1) of 2, 4, 6 and 8 is approximately:",6.67,2.58,4,5
+"The mean absolute deviation about the mean of 5, 7, 9, 11 and 13 is:",2,12,2.4,8
+"The mean absolute deviation about the median of 3, 6, 7, 10 and 19 is:",7,4,5,4.4
+"If Q1 = 15 and Q3 = 45, the quartile deviation is:",60,7.5,30,15
+"If Q1 = 12 and Q3 = 28, the coefficient of quartile deviation is:",0.8,2.5,0.4,8
+The interquartile range of a data set with Q1 = 22 and Q3 = 57 is:,17.5,35,79,39.5
+"If the variance of a data set is 49 and its mean is 35, the coefficient of variation is:",71%,140%,7%,20%
+The coefficient of variation of a data set is 25% and its mean is 60. The standard deviation is:,15,25,35,2.4
+The coefficient of variation is 12% and the standard deviation is 6. The mean is:,50,72,0.5,20
+"The SD of a data set is 5. If every observation is increased by 8, the new SD is:",13,5,40,8
+"The variance of a data set is 6. If every observation is multiplied by 5, the new variance is:",11,30,150,6
+"If Var(X) = 9, then the standard deviation of Y = ?2X + 7 is:",?6,13,36,6
+"For 10 observations, ?x = 50 and ?x² = 340. The population variance is:",9,3,29,34
+The mean of 5 observations is 6 and their population variance is 4. The value of ?x² is:,20,100,200,180
+Batter P has mean 50 runs with SD 10 and Batter Q has mean 40 runs with SD 6. Who is more consistent?,"Batter P, since the mean is higher","Both, since the SDs are close","Batter P, since the CV is 20%","Batter Q, since the CV is 15%"
+Two machines fill bottles with a mean of 500 ml. Machine 1 has SD 3 ml and Machine 2 has SD 9 ml. Which statement is correct?,Uniformity cannot be judged from the SD,Machine 1 fills more uniformly,Both are equally uniform because the means match,Machine 2 fills more uniformly
+Which of the following is a relative (unit-free) measure of dispersion?,Coefficient of variation,Standard deviation,Quartile deviation,Range
+Weights are recorded in kilograms. The variance of these weights is expressed in:,kg,?kg,kg²,No unit
+Which measure of dispersion is least affected by one extremely large value?,Standard deviation,Interquartile range,Variance,Range
+A value of 95 comes from a data set with mean 75 and SD 8. Its z-score is:,?2.5,20,0.4,2.5
+"Using the (n + 1)/4 position rule, Q1 of 4, 8, 12, 16, 20, 24, 28, 32, 36, 40 and 44 is:",11,8,16,12
+"Using the 3(n + 1)/4 position rule, Q3 of 2, 5, 6, 9, 13, 17 and 20 is:",15,20,17,13
+The fifth decile (D5) of a data set is equal to its:,Median,Third quartile,Mean,First quartile
+The third quartile (Q3) is the same as which percentile?,25th,75th,30th,50th
+A student is at the 75th percentile in a test taken by 400 students. About how many students scored at or below this student?,100,75,325,300
+"A data set has Q1 = 20 and Q3 = 36. By the 1.5 × IQR rule, values above which limit are outliers?",44,72,60,52
+"A data set has Q1 = 40 and Q3 = 60. By the 1.5 × IQR rule, which value is an outlier?",5,88,75,12
+"If Mean = 62, Mode = 68 and SD = 12, Karl Pearson's coefficient of skewness is:",?6,?0.5,?0.05,0.5
+"If Mean = 45, Median = 42 and SD = 9, the skewness coefficient 3(Mean ? Median)/SD is:",?1,0.33,1,3
+"Karl Pearson's coefficient of skewness is 0.4, the mean is 50 and the SD is 10. The mode is:",49.6,54,40,46
+"If Q1 = 10, Q2 = 25 and Q3 = 30, Bowley's coefficient of skewness is:",?0.5,0.5,0,?0.25
+"If Q1 = 25, Q2 = 35 and Q3 = 45, the distribution (by Bowley's coefficient) is:",Negatively skewed,Symmetric,Positively skewed,Leptokurtic
+"When Mean < Median < Mode, the distribution is:",Negatively skewed,Symmetric,Platykurtic,Positively skewed
+Most employees earn modest salaries and a few earn extremely high ones. The distribution of salaries has:,A long tail to the left,No tail on either side,A long tail to the right,Two equal tails
+An easy exam in which most students score above 85 and a few score very low is likely to be:,Positively skewed,Uniform,Symmetric,Negatively skewed
+A distribution with kurtosis ?? = 2 is called:,Positively skewed,Platykurtic,Mesokurtic,Leptokurtic
+The kurtosis ?? of a normal distribution is:,1,0,3,2
+The second central moment of a distribution is equal to its:,Standard deviation,Variance,Skewness,Mean
+The first two raw moments about zero are ??? = 5 and ??? = 34. The standard deviation is:,29,9,5.83,3
+"For a distribution, ?? = 4 and ?? = 64. The kurtosis ?? = ??/??² and its type are:","4, leptokurtic","16, leptokurtic","4, platykurtic","3, mesokurtic"
+"As the price of a product rises, its demand steadily falls. The correlation between price and demand is:",Negative,Zero,Positive,Undefined
+Which of the following CANNOT be a value of Pearson's correlation coefficient?,0,1.2,0.08,?0.95
+Which value of r shows the strongest linear relationship?,0.40,?0.15,0.85,?0.92
+A correlation coefficient of r = +1 means that all the points in the scatter plot lie:,Exactly on a falling straight line,On a U-shaped curve,Exactly on a rising straight line,In a random cloud
+"If Cov(X, Y) = ?18, ?X = 4 and ?Y = 6, the correlation coefficient is:",?1.33,?3,0.75,?0.75
+"If r = 0.5, ?X = 8 and ?Y = 10, then Cov(X, Y) is:",40,160,80,4
+"If r = 0.6, Cov(X, Y) = 27 and ?X = 5, then ?Y is:",16.2,3.24,9,81
+The correlation between X and Y is 0.6. The correlation between U = 4X + 1 and V = ?3Y + 2 is:,?7.2,?0.6,0.6,0.05
+"If heights in centimetres are converted into metres, their correlation with weight:",Remains unchanged,Is divided by 100,Changes sign,Is multiplied by 100
+"If r = ?0.7 between screen time and sleep hours, the proportion of variation in sleep explained by screen time is:",51%,49%,?49%,70%
+The coefficient of determination between X and Y is 0.64 and the slope of the regression line is negative. The value of r is:,?0.64,0.4096,?0.8,0.8
+"Two judges rank 4 dishes as Judge A: 1, 2, 3, 4 and Judge B: 4, 3, 2, 1. Spearman's rank correlation coefficient is:",0,1,?0.5,?1
+"For n = 6 pairs of ranks with ?d² = 14, Spearman's rank correlation coefficient is:",0.6,0.4,0.7,0.86
+"Two interviewers rank 5 candidates as A: 1, 2, 3, 4, 5 and B: 3, 1, 2, 5, 4. Spearman's rank correlation coefficient is:",0.5,0.8,0.6,0.4
+"For n = 10 pairs of ranks, Spearman's coefficient is 0.8. The value of ?d² is:",66,33,132,20
+"If two rankings are identical, then ?d² and Spearman's coefficient are:",0 and 0,1 and 0,1 and 1,0 and 1
+Spearman's rank correlation is preferred over Pearson's r when:,Both variables have equal means,The data is nominal,The variables are exactly linear,The data consists of ordinal ranks
+"For the regression line Y = 12 ? 3X, the predicted value of Y when X = 2 is:",18,?6,6,9
+"For the regression line Y = 4 + 1.5X, Y is predicted to be 19 when X is:",12,10,32.5,15
+"A model for monthly sales is Sales = 20 + 4 × (Ads), in thousands of rupees. When Ads increases by 1 unit, predicted sales:",Increase by 4 units,Increase by 20 units,Increase by 24 units,Decrease by 4 units
+"In the regression equation Y = a + bX, the constant a represents the:",Correlation between X and Y,Value of Y when X = 0,Value of X when Y = 0,Change in Y for a unit change in X
+"For the line Y = 3 + 2X, an observed point is (5, 15). The residual (observed ? predicted) is:",13,12,2,?2
+"For X: 1, 2, 3 and Y: 3, 5, 10, the least-squares regression line of Y on X is:",Y = 1 + 3.5X,Y = 3.5 ? X,Y = ?1 + 2.5X,Y = ?1 + 3.5X
+"For X: 2, 4, 6, 8 and Y: 5, 6, 9, 12, the slope of the regression line of Y on X is:",1.2,0.83,2.4,1.0
+"If x? = 10, ? = 25 and the slope of Y on X is 2, the intercept is:",15,45,5,?5
+"If r = 0.8, ?X = 4 and ?Y = 6, the regression coefficient of Y on X (byx) is:",1.2,1.5,0.8,0.53
+"If byx = 1.6 and bxy = 0.4, the correlation coefficient r is:",2.0,1.0,0.64,0.8
+"If byx = ?0.9 and bxy = ?0.4, the correlation coefficient r is:",?0.65,?0.6,0.6,?0.36
+"The regression lines are Y = 0.5X + 4 and X = 0.8Y + 4. The means (x?, ?) are:","(4, 4)","(10, 12)","(12, 10)","(8, 8)"
+A model built from ads budgets between ?1 lakh and ?5 lakh is used to predict sales for ?50 lakh. This is unreliable because it involves:,Interpolation,Stratification,Rank correlation,Extrapolation
+Cities with more hospitals report more deaths. The most sensible explanation is:,Hospitals cause deaths,City population affects both variables,Hospitals and deaths are unrelated,Deaths cause hospitals to be built
+Adding one extreme outlier to a small data set changed Pearson's r from 0.1 to 0.8. The best conclusion is:,"r is sensitive to outliers, so check the scatter plot",The true correlation must be 0.8,The variables now have a causal relationship,Outliers never affect r
+A fair die is rolled once. The probability of getting a number greater than 4 is:,1/6,1/3,1/2,2/3
+A card is drawn from a well-shuffled pack of 52. The probability that it is a king is:,1/4,1/52,1/13,4/13
+A card is drawn from a pack of 52. The probability that it is a heart or a queen is:,1/52,17/52,1/4,4/13
+Three fair coins are tossed. The probability of getting exactly two heads is:,3/8,1/8,1/4,1/2
+Four fair coins are tossed. The probability of getting at least one head is:,1/16,3/4,15/16,1/2
+Two fair dice are rolled. The probability that the sum is 9 is:,1/6,5/36,1/12,1/9
+Two fair dice are rolled. The probability that both show the same number is:,1/36,1/6,5/6,1/3
+A bag has 4 green and 6 white balls. Two balls are drawn without replacement. The probability that both are green is:,2/15,2/5,1/3,4/25
+A box has 5 good and 3 defective chips. Two are drawn without replacement. The probability of getting exactly one defective chip is:,15/32,3/8,15/28,15/56
+"If P(A) = 0.35, the probability that A does not occur is:",0.7,0.65,1.35,0.35
+"If P(A) = 0.7, P(B) = 0.5 and P(A ? B) = 0.9, then P(A ? B) is:",1.2,0.35,0.2,0.3
+A and B are mutually exclusive with P(A) = 0.25 and P(B) = 0.4. Then P(A ? B) is:,0.65,0.1,0.55,0.15
+A and B are independent with P(A) = 0.4 and P(B) = 0.5. Then P(A ? B) is:,0.7,0.8,0.2,0.9
+"If P(B) = 0.6 and P(A | B) = 0.25, then P(A ? B) is:",0.35,0.42,0.85,0.15
+Two shooters hit a target independently with probabilities 0.8 and 0.7. The probability that both miss is:,0.56,0.5,0.06,0.94
+"Machine A makes 60% of items with 2% defective, and Machine B makes 40% with 5% defective. The probability that a random item is defective is:",0.035,0.032,0.02,0.07
+"Machine X makes 70% of items with 1% defective, and Machine Y makes 30% with 4% defective. A defective item is found. The probability that it came from Y is approximately:",0.63,0.37,0.80,0.30
+"A test detects a fault in 90% of faulty devices and wrongly flags 5% of good ones. If 10% of devices are faulty, the probability that a flagged device is really faulty is approximately:",0.90,0.67,0.45,0.10
+The number of heads in 10 tosses of a coin is an example of a:,Continuous random variable,Normal random variable,Categorical variable,Discrete random variable
+"A random variable takes the values 1, 2 and 3 with probabilities 0.2, k and 0.5. The value of k is:",0.5,0.7,0.3,0.1
+"X takes the values 0, 1, 2 and 3 with probabilities 0.1, 0.3, 0.4 and 0.2. The expected value E(X) is:",1.5,1.7,0.25,2
+"X takes the values 1, 2 and 3 with probabilities 0.3, 0.4 and 0.3. The variance of X is:",2,0.77,0.6,4.6
+A game pays ?60 if a fair die shows 6 and nothing otherwise. The expected payment per roll is:,?10,?6,?30,?60
+"For a binomial distribution with n = 5 and p = 0.5, P(X = 3) is:",0.125,0.15625,0.5,0.3125
+"For a binomial distribution with n = 20 and p = 0.4, the mean and variance are:",8 and 4.8,8 and 3.2,8 and 2.19,12 and 4.8
+A binomial distribution has mean 6 and variance 4. The values of n and p are:,12 and 1/2,24 and 1/4,18 and 1/3,9 and 2/3
+A quiz has 4 MCQs with 4 options each. A student guesses every answer. The probability of at least one correct answer is approximately:,0.316,0.684,0.250,0.422
+"A Poisson variable has mean 3. The probability of no event, P(X = 0), is (take e?³ ? 0.050):",0.149,0.224,0.950,0.050
+Calls arrive at a help desk as a Poisson process with ? = 1 per minute. The probability of at least 2 calls in a minute is (take e?¹ ? 0.368):,0.736,0.632,0.264,0.184
+The variance of a Poisson distribution is 9. Its standard deviation and mean are:,3 and 9,81 and 9,3 and 3,9 and 3
+Marks are normally distributed with mean 60 and SD 5. About 95% of the marks lie between:,40 and 80,50 and 70,55 and 65,45 and 75
+Heights are normally distributed with mean 165 cm and SD 6 cm. The percentage of people taller than 171 cm is about:,32%,2.5%,34%,16%
+"For a normal distribution, the mean, median and mode are:",Always equal to zero,In the order mean > median > mode,All equal,In the order mean < median < mode
+The variance of a chi-square distribution with 6 degrees of freedom is:,3,6,36,12

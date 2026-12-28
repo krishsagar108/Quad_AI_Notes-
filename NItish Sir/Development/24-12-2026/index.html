@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 4fr;
+            grid-template-rows: 1fr 5fr 2fr;
+            height: 98vh;
+
+        }
+
+        .nav {
+            border: 1px solid black;
+            grid-column-start: 1;
+            grid-column-end: -1;
+            display: grid;
+            grid-template-columns: 1fr 4fr;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .side {
+            border: 1px solid black;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+        .main {
+            border: 1px solid black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+
+        }
+
+        .footer {
+            border: 1px solid black;
+            grid-column-start: -3;
+            grid-column-end: -1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+
+
+        }
+
+        .logo {
+            margin-left: 100px;
+            height: 70px;
+            width: 70px;
+            border: 1px dotted black;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: pulse 2s ease-in-out infinite;
+            box-shadow: 0 0 10px rgba(0, 150, 255, 0.4);
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 5px rgba(0, 150, 255, 0.3);
+            }
+
+            50% {
+                transform: scale(1.2);
+                box-shadow: 0 0 20px rgba(0, 150, 255, 0.8);
+            }
+
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 5px rgba(0, 150, 255, 0.3);
+            }
+        }
+
+
+
+        .link {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+            font-weight: bolder;
+            font-size: larger;
+        }
+
+        .box {
+            height: 250px;
+            width: 350px;
+            border: 1px solid black;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 5px 5px 10px red;
+        }
+
+        button {
+            height: 50px;
+            width: 90px;
+            font-weight: bold;
+            font-size: large;
+            border-radius: 7px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- parent -->
+    <div class="container">
+        <!-- navbar -->
+        <div class="nav">
+            <!-- logo -->
+            <div class="logo">
+                <a href="#">Logo</a>
+            </div>
+            <!-- link -->
+            <div class="link">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+                <a href="#">Login</a>
+                <a href="#">Login</a>
+                <a href="#">Login</a>
+            </div>
+        </div>
+        <!-- sidebar -->
+        <div class="side">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Login</a>
+            <a href="#">Login</a>
+            <a href="#">Login</a>
+        </div>
+        <!-- main -->
+        <div class="main">
+            <div class="box">JokeCenter</div>
+            <div class="btn">
+                <button onclick="getNextJoke()">Next</button>
+            </div>
+
+        </div>
+        <!-- footer -->
+        <div class="footer">
+
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Login</a>
+            <a href="#">Login</a>
+            <a href="#">Login</a>
+            <a href="#">Login</a>
+            <a href="#">Login</a>
+        </div>
+    </div>
+
+    <script>
+
+        let box = document.getElementsByClassName('box')[0];
+
+        async function getNextJoke() {
+            let res = await fetch('https://v2.jokeapi.dev/joke/Christmas')
+            let data = await res.json()
+            console.log(data);
+
+            box.innerHTML = `
+            <h6>${data.setup} </h6>
+            <p> ${data.delivery}</p>
+            `
+            
+            
+
+        }
+
+        getNextJoke()
+
+    </script>
+</body>
+
+</html>

@@ -341,18 +341,18 @@
 // Prototypal inheritance is JavaScript's core mechanism where objects inherit properties and methods directly from other objects, rather than copying blueprints from classical classes.
 
 
-let obj_3 = {
-    city:'Patna'
-}
+// let obj_3 = {
+//     city:'Patna'
+// }
 
-let obj_2 = {
-    age:17,
-    __proto__:obj_3
-}
-let obj = {
-    name:"abhi",
-    __proto__:obj_2
-}
+// let obj_2 = {
+//     age:17,
+//     __proto__:obj_3
+// }
+// let obj = {
+//     name:"abhi",
+//     __proto__:obj_2
+// }
 
 
-console.log(obj.city);
+// console.log(obj.city);
